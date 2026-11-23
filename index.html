@@ -260,7 +260,33 @@ details.sub .sub-body{padding:0 14px 12px;font-size:14.5px}
 #retNow{display:none;margin-top:8px}
 .ret-ta{width:100%;min-height:70px;font-family:inherit;font-size:15px;line-height:1.8;background:var(--card);color:var(--ink);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:6px 0 14px;resize:vertical}
 .ret-go{font-family:inherit;font-size:14px;background:var(--accent);color:var(--on-accent);border:none;border-radius:20px;padding:7px 16px;cursor:pointer;margin-top:8px}
-
+/* ===== صفحة كسر حلقة الأفكار ===== */
+.practice-tabs button.active{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.lp-flow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:14px 0;font-size:13px}
+.lp-flow span{background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:4px 12px;font-weight:700}
+.lp-form{background:var(--card);border:2px solid var(--accent);border-radius:16px;padding:16px 18px;margin:18px 0}
+.lp-form h4{margin:0 0 10px;color:var(--accent);font-size:16px}
+.lp-form label{display:block;font-weight:700;font-size:14px;margin:12px 0 2px}
+.lp-form label small{font-weight:400;color:var(--muted)}
+.lp-form input[type=text],.lp-form select{width:100%;font-family:inherit;font-size:15px;background:var(--bg);color:var(--ink);border:1px solid var(--border);border-radius:10px;padding:9px 12px}
+.lp-form input[type=range]{width:100%;accent-color:var(--rose)}
+.lp-int{display:flex;align-items:center;gap:12px}
+.lp-int output{min-width:44px;text-align:center;font-weight:900;font-size:20px;color:var(--rose)}
+.lp-checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px;margin-top:6px}
+.lp-checks label{font-weight:400;font-size:13.5px;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:8px 10px;margin:0;cursor:pointer}
+.lp-q{display:grid;grid-template-columns:1fr 150px;gap:10px;align-items:center;margin:8px 0}
+.lp-q span{font-size:14.5px}
+.lp-timer{display:flex;align-items:center;gap:12px;margin:10px 0}
+.lp-timer b{font-size:24px;color:var(--rose);min-width:70px;font-variant-numeric:tabular-nums}
+.lp-btn{font-family:inherit;font-size:14px;background:var(--accent);color:var(--on-accent);border:none;border-radius:20px;padding:8px 16px;cursor:pointer}
+.lp-btn.alt{background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent)}
+.lp-btn.warn{background:var(--warn-soft);color:var(--warn);border:1px solid var(--warn)}
+.lp-actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.lp-hist{border:1px solid var(--border);border-right:4px solid var(--rose);border-radius:12px;background:var(--card);padding:10px 14px;margin:10px 0;font-size:14px}
+.lp-hist pre{white-space:pre-wrap;font-family:inherit;margin:8px 0 0;font-size:13.5px;line-height:1.8}
+.lp-hist .meta{color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#lpWarn{display:none}
+@media(max-width:600px){.lp-q{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -274,6 +300,7 @@ details.sub .sub-body{padding:0 14px 12px;font-size:14.5px}
 <p class="sub">قراءة وتحليل لجلسات IFS الذاتية اللي كتبتيها</p>
 <div class="grp">الحين</div>
 <button data-t="return-session">🌿 رجعيني</button>
+  <button data-t="loop">🔁 أفكار تتكرر</button>
 <div class="grp">البداية</div>
 <button data-t="intro" class="active">📖 مقدمة ومهم تقرينها</button>
   <button onclick="window.location.href='gptnotes.html';">From notes gpt</button>
@@ -311,6 +338,218 @@ details.sub .sub-body{padding:0 14px 12px;font-size:14.5px}
 </nav>
 
 <main>
+  <!-- LOOP BREAKER -->
+<section id="loop">
+<span class="badge">أداة يومية · كل ما جتچ الأفكار</span>
+<h2>🔁 كسر حلقة الأفكار المتكررة</h2>
+<div class="situation"><b>كيف تستخدمينها:</b> أول ما تحسين إن الفكرة ترجع وترجع، افتحي هالصفحة وامشي من الخطوة 1 إلى 6 (10–25 دقيقة). مو لازم تكملين كلهم كل مرة؛ حتى الخطوة 1 لحالها تفرق. كل اللي تكتبينه ينحفظ بجوالچ ويتحول لسجل تقدرين ترجعين له.</div>
+
+<div class="lp-flow"><span>1 التقاط</span>→<span>2 سؤال</span>→<span>3 تفريغ</span>→<span>4 اختيار</span>→<span>5 حركة</span>→<span>6 تثبيت</span></div>
+
+<div class="care" id="lpWarn">
+<h3>🛟 وقفة</h3>
+<p>اخترتي شدة عالية (9–10) أو كتبتي فكرة عن الاختفاء. لا تكملين الأسئلة وحدچ الحين. روحي لجسمچ (ماي، تنفس، رجولچ على الأرض) وكلمي شخص تثقين فيه أو مختص. لو حسيتي إنچ مو آمنة: 999 في البحرين أو <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a>.</p>
+</div>
+
+<div class="practice-tabs">
+<button type="button" data-practice="lp-1" class="active">1 · التقاط</button>
+<button type="button" data-practice="lp-2">2 · سؤال</button>
+<button type="button" data-practice="lp-3">3 · تفريغ</button>
+<button type="button" data-practice="lp-4">4 · اختيار</button>
+<button type="button" data-practice="lp-5">5 · حركة</button>
+<button type="button" data-practice="lp-6">6 · تثبيت</button>
+<button type="button" data-practice="lp-hist">📚 سجلي</button>
+</div>
+
+<!-- STEP 1 -->
+<div id="lp-1" class="practice-panel active">
+<h3>1️⃣ التقطي حلقة التكرار</h3>
+<div class="quote2">«ما تقدرين تغيرين اللي ما تلاحظينه.»</div>
+<div class="card">
+<p><b>ليش هالخطوة؟</b> الفكرة المتكررة تشتغل بالخلفية وإنتِ جواها، فتحسينها «حقيقة» مو «فكرة». لما تقفين وتسمّينها، تطلعين خطوة من جوا الحلقة لبرا، وهذا اللي يسوي المسافة.</p>
+<ul class="solution">
+<li><b>وقفي ولاحظي:</b> 3 أنفاس بطيئة. لا تحاولين تغيرين شي.</li>
+<li><b>سمّي الفكرة المتكررة بجملة وحدة:</b> مثل «ليش هي تستحق وأنا لا» أو «أنا الغلط».</li>
+<li><b>اكتبيها حرفيًا:</b> الكتابة تطلعها من راسچ لورقة.</li>
+<li><b>قيّمي شدتها من 1 إلى 10:</b> هذا الرقم هو مقياسچ قبل وبعد.</li>
+</ul>
+</div>
+<div class="reassure"><b>نصيحة الخبير:</b><br>💡 <b>الفكرة:</b> الوعي يخلق مسافة.<br>⚠️ <b>الخطأ:</b> تجاهل الحلقات الخفيفة لأنها «صغيرة».<br>⚡ <b>الاختصار:</b> سمّي الفكرة عشان تنفك.</div>
+
+<div class="lp-form">
+<h4>📝 فورم الخطوة 1</h4>
+<label>شنو الفكرة اللي ترجع؟ <small>(بجملة وحدة، بكلامچ)</small></label>
+<input type="text" class="lpf" id="lp-thought" data-l="الفكرة المتكررة">
+<label>شنو اللي حرّكها؟ <small>(موقف، صورة، رسالة، صمت، مقارنة...)</small></label>
+<input type="text" class="lpf" id="lp-trigger" data-l="المحفّز">
+<label>وين أحسها بجسمي؟ <small>(صدر، حلق، بطن، ظهر، ما أحس بشي)</small></label>
+<input type="text" class="lpf" id="lp-body" data-l="مكانها بالجسم">
+<label>كم مرة رجعت اليوم؟ <small>(تقريبًا)</small></label>
+<input type="text" class="lpf" id="lp-count" data-l="عدد التكرار اليوم">
+<label>شدتها الحين (1–10)</label>
+<div class="lp-int"><input type="range" min="1" max="10" value="5" class="lpf" id="lp-int1" data-l="الشدة قبل"><output id="lp-int1o">5</output></div>
+</div>
+</div>
+
+<!-- STEP 2 -->
+<div id="lp-2" class="practice-panel">
+<h3>2️⃣ اسألي الفكرة</h3>
+<div class="quote2">«أغلب الحلقات تعيش لأننا ما نتحداها أبدًا.»</div>
+<div class="card">
+<p><b>ليش هالخطوة؟</b> الفكرة تتصرف كأنها خبر مؤكد. الأسئلة تحوّلها من «حكم» إلى «ادعاء نفحصه». ما نبي نصير متفائلين غصب، نبي نصير دقيقين.</p>
+<ul class="solution">
+<li><b>اسألي 4 أسئلة:</b> هل هي صحيحة؟ هل تفيدني؟ هل لازم أفكر فيها الحين؟ هل هي بيدي؟</li>
+<li><b>كوني صادقة:</b> «ما أعرف» جواب كامل ومحترم.</li>
+<li><b>افصلي الوقائع عن القصة:</b> الواقعة تنصور بكاميرا، القصة تفسير عقلچ.</li>
+<li><b>شوفي التشوهات:</b> هل فيها قراءة أفكار؟ تهويل؟ «كلشي أو لا شي»؟</li>
+</ul>
+</div>
+<div class="reassure"><b>نصيحة الخبير:</b><br>💡 <b>الفكرة:</b> الأسئلة تضعف الحلقات.<br>⚠️ <b>الخطأ:</b> تصديق الفكرة تلقائيًا.<br>⚡ <b>الاختصار:</b> الحقائق أول، القصة بعدين.</div>
+
+<div class="lp-form">
+<h4>📝 فورم الخطوة 2</h4>
+<div class="lp-q"><span>1. هل هي صحيحة؟</span><select class="lpf" id="lp-q1" data-l="صحيحة؟"><option value="">اختاري</option><option>أكيد</option><option>جزء منها</option><option>ما أعرف</option><option>لا</option></select></div>
+<div class="lp-q"><span>2. هل تفيدني؟</span><select class="lpf" id="lp-q2" data-l="تفيدني؟"><option value="">اختاري</option><option>أي</option><option>شوي</option><option>ما أعرف</option><option>لا</option></select></div>
+<div class="lp-q"><span>3. هل لازم أفكر فيها الحين؟</span><select class="lpf" id="lp-q3" data-l="ضرورية الحين؟"><option value="">اختاري</option><option>أي</option><option>تقدر تنتظر</option><option>ما أعرف</option><option>لا</option></select></div>
+<div class="lp-q"><span>4. هل هي بيدي؟</span><select class="lpf" id="lp-q4" data-l="بيدي؟"><option value="">اختاري</option><option>أي</option><option>جزء منها</option><option>ما أعرف</option><option>لا</option></select></div>
+<label>الوقائع <small>(شنو صار فعلًا؟ كأن كاميرا صورته)</small></label>
+<textarea class="ret-ta lpf" id="lp-facts" data-l="الوقائع"></textarea>
+<label>القصة <small>(شنو فسّره عقلي؟ شنو توقعت؟)</small></label>
+<textarea class="ret-ta lpf" id="lp-story" data-l="القصة"></textarea>
+<label>تشوهات ممكن تكون موجودة</label>
+<div class="lp-checks">
+<label><input type="checkbox" class="lpf" id="lp-d1" data-l="قراءة أفكار"> أقرأ أفكار غيري</label>
+<label><input type="checkbox" class="lpf" id="lp-d2" data-l="تهويل"> أهوّل / أتوقع الأسوأ</label>
+<label><input type="checkbox" class="lpf" id="lp-d3" data-l="كلشي أو لا شي"> كلشي أو لا شي</label>
+<label><input type="checkbox" class="lpf" id="lp-d4" data-l="أنا السبب"> «أنا الغلط / أنا السبب»</label>
+<label><input type="checkbox" class="lpf" id="lp-d5" data-l="مقارنة"> مقارنة تحكم على قيمتي</label>
+<label><input type="checkbox" class="lpf" id="lp-d6" data-l="مشاعر=حقائق"> أحس فأتأكد إنها حقيقة</label>
+</div>
+<label>صياغة أدق وأهدأ <small>(مو لازم إيجابية، بس أدق)</small></label>
+<textarea class="ret-ta lpf" id="lp-balanced" data-l="الصياغة الأدق"></textarea>
+<p style="font-size:13px;color:var(--muted)">مثال: بدل «أنا ما أستاهل» ← «أحس إني ما أستاهل لما أقارن، وهذا شعور مو دليل».</p>
+</div>
+</div>
+
+<!-- STEP 3 -->
+<div id="lp-3" class="practice-panel">
+<h3>3️⃣ فرّغي وأطلقي</h3>
+<div class="quote2">«طلعيها من راسچ وحطيها على الورق.»</div>
+<div class="card">
+<p><b>ليش هالخطوة؟</b> الراس يستخدم الفكرة كأنها «مهمة معلّقة» لازم تنحل، فتدور وتدور. الكتابة تقول للدماغ: «انحفظت، تقدر ترتاح».</p>
+<ul class="solution">
+<li><b>اطلعي كل شي:</b> أفكار، غضب، خوف، كلام لأشخاص، أي شي.</li>
+<li><b>بدون تحرير:</b> لا إملاء ولا ترتيب ولا حكم. بصوتچ إذا الكتابة ثقيلة (مذكرة صوتية).</li>
+<li><b>وقت محدد:</b> 10 دقايق وتوقفين.</li>
+<li><b>صفّي المتراكم:</b> اللي ما انقال يتراكم، فاكتبي حتى الصغير.</li>
+</ul>
+</div>
+<div class="reassure"><b>نصيحة الخبير:</b><br>💡 <b>الفكرة:</b> التفريغ يخلق مساحة ذهنية.<br>⚠️ <b>الخطأ:</b> تخزين كل شي براسچ.<br>⚡ <b>الاختصار:</b> تفريغ 10 دقايق.</div>
+<div class="care"><p>لو التفريغ سحبچ لذكريات ثقيلة أو خدر أو بكاء ما تقدرين توقفينه، وقفي، رجّعي قدمچ للأرض واشربي ماي. التفريغ مو نبش.</p></div>
+
+<div class="lp-form">
+<h4>📝 فورم الخطوة 3</h4>
+<div class="lp-timer"><b id="lpT3">10:00</b><button type="button" class="lp-btn" id="lpT3b">▶ ابدئي 10 دقايق</button></div>
+<label>اكتبي كل شي <small>(بدون تحرير، بدون حكم)</small></label>
+<textarea class="ret-ta lpf" id="lp-dump" data-l="التفريغ" style="min-height:200px"></textarea>
+<label style="font-weight:400"><input type="checkbox" class="lpf" id="lp-nodit" data-l="كتبت بدون تحرير"> كتبت بدون تحرير ولا حكم</label>
+<div class="lp-actions"><button type="button" class="lp-btn warn" id="lpClearDump">🗑️ امسحي التفريغ (للتخلص منه)</button></div>
+</div>
+</div>
+
+<!-- STEP 4 -->
+<div id="lp-4" class="practice-panel">
+<h3>4️⃣ اختاري تركيز أفضل</h3>
+<div class="quote2">«وضوح الاتجاه ييي من الاختيار، مو من التفكير الزايد.»</div>
+<div class="card">
+<p><b>ليش هالخطوة؟</b> الفراغ اللي تتركه الفكرة بعد التفريغ يرجع يمتلي بنفس الفكرة إذا ما حطيتي شي بداله. هنا تقررين وين يروح انتباهچ.</p>
+<ul class="solution">
+<li><b>حددي شنو الأهم لچ الحين:</b> مو بالمطلق، اليوم بس.</li>
+<li><b>اختاري الخطوة الصحيحة الجاية:</b> وحدة بس، صغيرة وواضحة.</li>
+<li><b>قرري شنو ما راح تركزين عليه:</b> اسم الفكرة + «مو الحين».</li>
+<li><b>اكتبيه:</b> القرار المكتوب أقوى من النية.</li>
+</ul>
+</div>
+<div class="reassure"><b>نصيحة الخبير:</b><br>💡 <b>الفكرة:</b> الوضوح اختيار مو شعور.<br>⚠️ <b>الخطأ:</b> مطاردة أولويات كثيرة.<br>⚡ <b>الاختصار:</b> أولوية وحدة، خطوة وحدة.</div>
+
+<div class="lp-form">
+<h4>📝 فورم الخطوة 4</h4>
+<label>شنو الأهم لي اليوم؟ <small>(بنتي، راحتي، نومي، صحتي... شي واحد)</small></label>
+<input type="text" class="lpf" id="lp-matters" data-l="الأهم اليوم">
+<label>شنو الخطوة الصحيحة الجاية؟ <small>(صغيرة وواضحة)</small></label>
+<input type="text" class="lpf" id="lp-next" data-l="الخطوة الجاية">
+<label>شنو قررت ما أركز عليه اليوم؟</label>
+<input type="text" class="lpf" id="lp-notfocus" data-l="ما أركز عليه">
+<p style="font-size:13px;color:var(--muted)">جملة اقتراح: «الفكرة موجودة، بس مو هي اللي تقرر وين يروح يومي.»</p>
+</div>
+</div>
+
+<!-- STEP 5 -->
+<div id="lp-5" class="practice-panel">
+<h3>5️⃣ سوّي خطوة صغيرة</h3>
+<div class="quote2">«الفعل يكسر الحلقات. الحركة تخلق الزخم.»</div>
+<div class="card">
+<p><b>ليش هالخطوة؟</b> الحلقة تعيش في الراس. أول ما يتحرك الجسم لشي ملموس، الانتباه ينتقل. ما ننتظر نحس بالاستعداد؛ الشعور ييي بعد الحركة مو قبلها.</p>
+<ul class="solution">
+<li><b>شي صغير الحين:</b> قهوة، دش، سقي نبتة، ترتيب زاوية، مشي لباب البيت.</li>
+<li><b>5 دقايق تكفي:</b> الهدف تبدين مو تخلصين.</li>
+<li><b>ابني دليل:</b> كل خطوة تصير دليل ضد «ما أقدر».</li>
+<li><b>الاستمرار أهم من القوة:</b> خطوة صغيرة كل يوم أحسن من يوم قوي وبعده انهيار.</li>
+</ul>
+</div>
+<div class="reassure"><b>نصيحة الخبير:</b><br>💡 <b>الفكرة:</b> الفعل يعيد برمجة الدماغ.<br>⚠️ <b>الخطأ:</b> انتظار الشعور بالجاهزية.<br>⚡ <b>الاختصار:</b> ابدئي صغير وابدئي الحين.</div>
+<div class="care"><p>لو جسمچ منهك أو في خدر قوي، الخطوة تكون «شرب ماي» أو «تغيير الجلسة». هذي تحسب خطوة كاملة.</p></div>
+
+<div class="lp-form">
+<h4>📝 فورم الخطوة 5</h4>
+<label>شنو الشي الصغير اللي بسويه الحين؟</label>
+<input type="text" class="lpf" id="lp-small" data-l="الخطوة الصغيرة">
+<div class="lp-timer"><b id="lpT5">05:00</b><button type="button" class="lp-btn" id="lpT5b">▶ ابدئي 5 دقايق</button></div>
+<label style="font-weight:400"><input type="checkbox" class="lpf" id="lp-smalldone" data-l="سويتها"> سويتها ✅ (حتى لو دقيقتين)</label>
+</div>
+</div>
+
+<!-- STEP 6 -->
+<div id="lp-6" class="practice-panel">
+<h3>6️⃣ ثبّتي النمط الجديد</h3>
+<div class="quote2">«دماغچ يتبع اللي تسوينه مرارًا.»</div>
+<div class="card">
+<p><b>ليش هالخطوة؟</b> الدورة ما تنكسر بجلسة وحدة. التكرار هو اللي يخلي النمط الجديد أسهل من القديم مع الوقت.</p>
+<ul class="solution">
+<li><b>احتفلي بالانتصارات الصغيرة:</b> «لاحظت الفكرة» انتصار.</li>
+<li><b>تتبعي تقدمچ:</b> الأرقام قبل وبعد تثبت لچ إنه يفرق.</li>
+<li><b>ابني عادة يومية تدعم الوضوح:</b> نوم، حركة، شمس، وقت بدون شاشة.</li>
+<li><b>كرري الدورة:</b> كل مرة أسهل من اللي قبلها.</li>
+</ul>
+</div>
+<div class="reassure"><b>نصيحة الخبير:</b><br>💡 <b>الفكرة:</b> التكرار يخلق حرية.<br>⚠️ <b>الخطأ:</b> توقع تغيير فوري.<br>⚡ <b>الاختصار:</b> سجل تقدم + تهيئة البيئة.</div>
+
+<div class="lp-form">
+<h4>📝 فورم الخطوة 6</h4>
+<label>شنو الانتصار الصغير اليوم؟ <small>(مثلًا: لاحظتها، وقفت، كتبت، تحركت)</small></label>
+<input type="text" class="lpf" id="lp-win" data-l="الانتصار الصغير">
+<label>شنو العادة اللي تدعمني بكرة؟ <small>(واحدة بس)</small></label>
+<input type="text" class="lpf" id="lp-habit" data-l="عادة الغد">
+<label>شدة الفكرة الحين (1–10)</label>
+<div class="lp-int"><input type="range" min="1" max="10" value="5" class="lpf" id="lp-int2" data-l="الشدة بعد"><output id="lp-int2o">5</output></div>
+<div class="lp-actions">
+<button type="button" class="lp-btn" id="lpSave">💾 احفظي الجلسة بسجلي</button>
+<button type="button" class="lp-btn alt" id="lpCopy">📋 انسخي الجلسة</button>
+<button type="button" class="lp-btn warn" id="lpNew">🆕 جلسة جديدة (امسحي الفورم)</button>
+</div>
+<p id="lpMsg" style="font-size:13.5px;color:var(--accent)"></p>
+</div>
+</div>
+
+<!-- HISTORY -->
+<div id="lp-hist" class="practice-panel">
+<h3>📚 سجل جلساتچ</h3>
+<p style="font-size:14px;color:var(--muted)">محفوظ بهالجوال بهالمتصفح بس. لو مسحتي بيانات المتصفح ينمسح، فانسخي المهم لمكان ثاني.</p>
+<div id="lpHistList"></div>
+</div>
+
+<footer class="note">أداة تنظيم وتفكير مو علاج. لو الأفكار تتكرر بشدة أو تتعبچ، شاركي السجل مع معالجتچ.</footer>
+</section>
 <!-- INTRO -->
 <section id="intro" class="active">
 <span class="badge">مقدمة</span>
@@ -2973,6 +3212,108 @@ btn.classList.add('active');
 document.getElementById('w-'+btn.dataset.w).classList.add('active');
 });
 });
+
+  <script>
+(function(){
+var sec=document.getElementById('loop'); if(!sec) return;
+var F=[].slice.call(sec.querySelectorAll('.lpf'));
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+function getV(e){return e.type==='checkbox'?(e.checked?'1':''):e.value;}
+function setV(e,v){if(e.type==='checkbox')e.checked=(v==='1');else e.value=v;}
+
+function checkWarn(){
+  var i=+(document.getElementById('lp-int1').value||0), j=+(document.getElementById('lp-int2').value||0);
+  var txt=(document.getElementById('lp-thought').value+' '+document.getElementById('lp-dump').value);
+  var bad=/اختفي|أختفي|اختفى|انتحر|أموت|اموت|ما أبي أعيش|ما ابي اعيش/.test(txt);
+  document.getElementById('lpWarn').style.display=(i>=9||j>=9||bad)?'block':'none';
+}
+F.forEach(function(e){
+  var v=ls('lp_'+e.id); if(v!==null&&v!==undefined) setV(e,v);
+  var o=document.getElementById(e.id+'o'); if(o) o.textContent=e.value;
+  e.addEventListener('input',function(){
+    ls('lp_'+e.id,getV(e));
+    var o=document.getElementById(e.id+'o'); if(o) o.textContent=e.value;
+    checkWarn();
+  });
+  e.addEventListener('change',function(){ls('lp_'+e.id,getV(e));});
+});
+checkWarn();
+
+function mmss(s){var m=Math.floor(s/60),r=s%60;return (m<10?'0':'')+m+':'+(r<10?'0':'')+r;}
+function timer(btnId,outId,secs){
+  var b=document.getElementById(btnId),o=document.getElementById(outId),t=null,left=secs;
+  b.addEventListener('click',function(){
+    if(t){clearInterval(t);t=null;left=secs;o.textContent=mmss(secs);b.textContent='▶ ابدئي من جديد';return;}
+    left=secs;o.textContent=mmss(left);b.textContent='⏹ وقّفي';
+    t=setInterval(function(){
+      left--;o.textContent=mmss(Math.max(left,0));
+      if(left<=0){clearInterval(t);t=null;b.textContent='✅ خلص الوقت';try{navigator.vibrate&&navigator.vibrate(300);}catch(e){}}
+    },1000);
+  });
+}
+timer('lpT3b','lpT3',600);
+timer('lpT5b','lpT5',300);
+
+document.getElementById('lpClearDump').addEventListener('click',function(){
+  var d=document.getElementById('lp-dump'); d.value=''; ls('lp_lp-dump','');
+});
+
+function buildText(){
+  var lines=[],d=new Date().toLocaleString('ar-BH');
+  lines.push('جلسة كسر الحلقة · '+d);
+  F.forEach(function(e){
+    if(e.id==='lp-dump') return; /* التفريغ خاص، ما ينحفظ ولا ينسخ */
+    var v=getV(e); if(!v||v==='') return;
+    if(e.type==='checkbox'){lines.push('✔ '+e.dataset.l);return;}
+    lines.push(e.dataset.l+': '+v);
+  });
+  return lines.join('\n');
+}
+function hist(){try{return JSON.parse(ls('lp_hist')||'[]');}catch(e){return [];}}
+function renderHist(){
+  var box=document.getElementById('lpHistList'),h=hist();
+  if(!h.length){box.innerHTML='<p>ما فيه جلسات محفوظة للحين.</p>';return;}
+  box.innerHTML='';
+  h.slice().reverse().forEach(function(it,idx){
+    var real=h.length-1-idx,div=document.createElement('div');div.className='lp-hist';
+    var meta=document.createElement('div');meta.className='meta';
+    meta.innerHTML='<span>'+it.d+'</span><span>الشدة: '+(it.i1||'؟')+' ← '+(it.i2||'؟')+'</span>';
+    var pre=document.createElement('pre');pre.textContent=it.t;
+    var del=document.createElement('button');del.type='button';del.className='lp-btn warn';del.textContent='حذف';del.style.marginTop='8px';
+    del.onclick=function(){var a=hist();a.splice(real,1);ls('lp_hist',JSON.stringify(a));renderHist();};
+    div.appendChild(meta);div.appendChild(pre);div.appendChild(del);box.appendChild(div);
+  });
+}
+renderHist();
+
+var msg=document.getElementById('lpMsg');
+document.getElementById('lpSave').addEventListener('click',function(){
+  var a=hist();
+  a.push({d:new Date().toLocaleString('ar-BH'),t:buildText(),i1:document.getElementById('lp-int1').value,i2:document.getElementById('lp-int2').value});
+  ls('lp_hist',JSON.stringify(a));renderHist();
+  msg.textContent='✅ انحفظت بسجلچ. (التفريغ ما ينحفظ بالسجل عمدًا.)';
+});
+document.getElementById('lpCopy').addEventListener('click',function(){
+  var t=buildText();
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){msg.textContent='✅ اننسخت.';}).catch(function(){
+    var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');msg.textContent='✅ اننسخت.';}catch(e){msg.textContent='ما قدرت أنسخ.';}
+    document.body.removeChild(ta);
+  });
+});
+document.getElementById('lpNew').addEventListener('click',function(){
+  if(!confirm('تمسحين الفورم الحالي؟ (السجل المحفوظ ما ينمسح)')) return;
+  F.forEach(function(e){
+    if(e.type==='range'){e.value=5;}else if(e.type==='checkbox'){e.checked=false;}else{e.value='';}
+    ls('lp_'+e.id,getV(e));
+    var o=document.getElementById(e.id+'o'); if(o) o.textContent=e.value;
+  });
+  checkWarn();msg.textContent='';
+  var first=sec.querySelector('[data-practice="lp-1"]'); if(first) first.click();
+});
+})();
+</script>
+  
 </script>
 </body>
 </html>
