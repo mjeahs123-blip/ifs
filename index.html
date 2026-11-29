@@ -335,6 +335,42 @@ table.sheet td{height:44px}
  details.sess>*{display:block!important}
  table.cal td{height:80px}
 }
+
+/* ===== صفحة الأهداف المهمة ===== */
+.goals-hero{
+  background:linear-gradient(135deg,var(--accent-soft),var(--rose-soft));
+  border:1px solid var(--border);border-radius:20px;padding:20px 22px;margin:18px 0 24px;
+}
+.goals-hero .big{font-size:20px;font-weight:900;line-height:1.8;margin:0 0 6px;}
+.goals-hero p{margin:0;font-size:14.5px;}
+.goals-reminder{
+  background:var(--accent);color:var(--on-accent);border-radius:18px;padding:18px 20px;
+  margin:20px 0;text-align:center;font-size:20px;font-weight:900;
+}
+.goals-group{margin:22px 0;}
+.goals-group h3{margin:0 0 10px;}
+.goal-list{display:flex;flex-direction:column;gap:8px;}
+.goal-item{
+  display:flex;align-items:flex-start;gap:10px;background:var(--card);
+  border:1px solid var(--border);border-radius:12px;padding:11px 13px;
+  cursor:pointer;transition:.15s;
+}
+.goal-item:hover{border-color:var(--accent);background:var(--accent-soft);}
+.goal-item input{
+  flex:0 0 auto;width:19px;height:19px;margin:3px 0 0;accent-color:var(--accent);cursor:pointer;
+}
+.goal-item span{font-size:14.5px;line-height:1.75;}
+.goal-item.done{opacity:.62;}
+.goal-item.done span{text-decoration:line-through;}
+.goals-progress{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 16px;margin:18px 0;
+}
+.goals-progress-bar{height:10px;background:var(--border);border-radius:10px;overflow:hidden;margin-top:8px;}
+.goals-progress-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--rose));border-radius:10px;transition:width .25s;}
+.goals-progress-txt{font-size:13px;color:var(--muted);text-align:center;margin-top:6px;}
+.goals-footer{background:var(--rose-soft);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin-top:22px;}
+.goals-footer b{color:var(--rose);}
+
 </style>
 </head>
 <body>
@@ -348,6 +384,7 @@ table.sheet td{height:44px}
 <p class="sub">قراءة وتحليل لجلسات IFS الذاتية اللي كتبتيها</p>
 <div class="grp">الحين</div>
   <button data-t="plan2027">📅 خطتي: ديسمبر ٢٠٢٦ و٢٠٢٧</button>
+  <button data-t="goals">🎯 الأهداف المهمة</button>
 <button data-t="return-session">🌿 رجعيني</button>
   <button data-t="loop">🔁 أفكار تتكرر</button>
 <div class="grp">البداية</div>
@@ -387,7 +424,107 @@ table.sheet td{height:44px}
 </nav>
 
 <main>
-  <!-- LOOP BREAKER -->
+  
+<section id="goals">
+<span class="badge">🎯 صفحة مرجعية · أهم الأشياء اللي أبي أرجع لها</span>
+<h2>🎯 الأهداف المهمة</h2>
+
+<div class="goals-hero">
+  <p class="big">مو هدفي أصير باردة. هدفي أرجع مريم.</p>
+  <p>أحب، أحتاج، أطلب، وأرفض — لكن قيمتي وحياتي ما تعتمد على رد أحد.</p>
+</div>
+
+<div class="goals-progress">
+  <b>تقدّمچ في الأهداف</b>
+  <div class="goals-progress-bar"><i id="goalsProgressBar"></i></div>
+  <div class="goals-progress-txt" id="goalsProgressTxt">0 من 0</div>
+</div>
+
+<div class="goals-reminder">لا ألاحق، ولا أعاقب. أعيش.</div>
+
+<div class="goals-group">
+<h3>🔴 الأهم</h3>
+<div class="goal-list">
+<label class="goal-item"><input type="checkbox" data-goal><span>أفصل قيمتي عن رد زوجي.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أتوقف عن تحويل المقارنة بأختي إلى حكم على نفسي.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أتعلم المسافة الداخلية وأنا مع زوجي.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>لا ألاحق ولا أعاقب — أعيش.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أرجع مريم بدل ما أجعل الزواج هو حياتي كلها.</span></label>
+</div>
+</div>
+
+<div class="goals-group">
+<h3>🟠 المقارنة</h3>
+<div class="goal-list">
+<label class="goal-item"><input type="checkbox" data-goal><span>عندما تظهر المقارنة أقول: «أنا مو قاعدة أحسدها، أنا قاعدة أحزن على نفسي.»</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أستخرج من المقارنة احتياجي الحقيقي بدل تقليد أختي.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أتوقف عن مراقبة حياة أختي لمعرفة قيمتي.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>«حياتها ليست امتحانًا لحياتي.»</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>لا أحوّل حسدي أو ألمي إلى جلد ذات.</span></label>
+</div>
+</div>
+
+<div class="goals-group">
+<h3>🟠 مع زوجي</h3>
+<div class="goal-list">
+<label class="goal-item"><input type="checkbox" data-goal><span>أستطيع أن أحبه وأحتاجه بدون مطاردة.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أستطيع أن أرفض بدون عقاب.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أستطيع أن أطلب بدون استجداء أو تبرير طويل.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>لا أحاول أن أجعله يشعر بما شعرت به.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>لا أجعل قيمتي معلقة باستجابته.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>عندما يكون موجودًا، أرجع إلى حياتي بدل مراقبته.</span></label>
+</div>
+</div>
+
+<div class="goals-group">
+<h3>🟡 الوجود والرغبات</h3>
+<div class="goal-list">
+<label class="goal-item"><input type="checkbox" data-goal><span>«أنا موجودة بدون إثبات.»</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أقول رغبتي مرة واحدة بدون شرح زائد.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>«خاطري يكفي لحاله.»</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أسأل نفسي: «شنو أبي أنا؟» بدل «شنو عند أختي؟»</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أبني هويتي من التجربة، لا من التفكير الزائد.</span></label>
+</div>
+</div>
+
+<div class="goals-group">
+<h3>🟡 مريم الصغيرة</h3>
+<div class="goal-list">
+<label class="goal-item"><input type="checkbox" data-goal><span>أكون مع نفسي عندما أخاف من الرفض.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>«أنا معاي.»</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>«ما راح أترك نفسي.»</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>«ما فيني شيء غلط.»</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>لا أحاكم مريم القديمة بوعي مريم الحالية.</span></label>
+</div>
+</div>
+
+<div class="goals-group">
+<h3>🟢 تنظيم التفعيل</h3>
+<div class="goal-list">
+<label class="goal-item"><input type="checkbox" data-goal><span>إذا تفعّلت: أوقف 20 ثانية.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أسمّي الجزء الذي اشتغل.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أهدئ جسمي قبل التحليل.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أفصل الحدث عن القصة التي أضافها عقلي.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>لا أتخذ قرارًا كبيرًا وأنا مفعّلة.</span></label>
+</div>
+</div>
+
+<div class="goals-group">
+<h3>🟢 بناء حياة مريم</h3>
+<div class="goal-list">
+<label class="goal-item"><input type="checkbox" data-goal><span>كل يوم أسوي شيئًا لأن «مريم» تبيه.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أرجع للرغبات والهوايات والفضول.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>يكون عندي عالم خاص بي لا يعتمد على زوجي.</span></label>
+<label class="goal-item"><input type="checkbox" data-goal><span>أجعل الزواج جزءًا من حياتي، وليس الحياة كلها.</span></label>
+</div>
+</div>
+
+<div class="goals-footer">
+<b>🤍 تذكير:</b> الهدف مو إنچ ما تتأثرين أبدًا. الهدف إنچ تلاحظين التفعيل أسرع، وترجعين لنفسچ أسرع، وما تخلين المقارنة أو ردّ فعل شخص ثاني يقرر قيمة يومچ.
+</div>
+</section>
+
+<!-- LOOP BREAKER -->
 <!-- LOOP BREAKER -->
 <section id="loop">
 <span class="badge">🔁 أداة يومية · كل ما جتچ الأفكار</span>
@@ -3682,6 +3819,33 @@ $('lpSave').addEventListener('click',function(){
 });
 
 faces();prog();
+})();
+</script>
+
+<script>
+(function(){
+  var sec=document.getElementById('goals');
+  if(!sec) return;
+  var items=[].slice.call(sec.querySelectorAll('[data-goal]'));
+  function update(){
+    var done=items.filter(function(x){return x.checked;}).length;
+    var total=items.length;
+    var bar=document.getElementById('goalsProgressBar');
+    var txt=document.getElementById('goalsProgressTxt');
+    if(bar) bar.style.width=(total ? done/total*100 : 0)+'%';
+    if(txt) txt.textContent=done+' من '+total+(done===total && total ? ' · 🌿 كملتيها كلها' : '');
+  }
+  items.forEach(function(el,i){
+    var key='important_goal_'+i;
+    try{el.checked=localStorage.getItem(key)==='1';}catch(e){}
+    el.closest('.goal-item').classList.toggle('done',el.checked);
+    el.addEventListener('change',function(){
+      try{localStorage.setItem(key,el.checked?'1':'0');}catch(e){}
+      el.closest('.goal-item').classList.toggle('done',el.checked);
+      update();
+    });
+  });
+  update();
 })();
 </script>
 </body>
