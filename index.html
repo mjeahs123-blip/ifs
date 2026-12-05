@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -371,6 +369,92 @@ table.sheet td{height:44px}
 .goals-footer{background:var(--rose-soft);border:1px solid var(--border);border-radius:16px;padding:16px 18px;margin-top:22px;}
 .goals-footer b{color:var(--rose);}
 
+
+.self-return .sr-alert{background:#fff6f6;border:1px solid rgba(180,70,70,.22);border-right:5px solid #b85c5c;border-radius:16px;padding:14px 16px;margin:16px 0;line-height:1.9}
+.self-return .sr-script-big{font-size:16px;line-height:2.05;background:#fffaf0;border:1px solid rgba(176,138,67,.25);border-radius:18px;padding:18px 20px;margin:15px 0}
+.self-return .quote2{background:rgba(255,255,255,.72);border-right:4px solid var(--rose);border-radius:12px;padding:10px 13px;line-height:1.9}
+.self-return ol,.self-return ul{line-height:2}
+.self-return .sr-card p{line-height:1.95}
+</style>
+<style>
+.life-v2{margin:28px 0;padding:24px;border:1px solid rgba(90,70,120,.16);border-radius:24px;background:linear-gradient(180deg,rgba(250,248,255,.96),rgba(255,255,255,.98));box-shadow:0 8px 30px rgba(50,40,70,.06)}
+.life-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}
+.life-card{padding:17px;border-radius:18px;background:#fff;border:1px solid rgba(90,70,120,.12)}
+.life-card b{display:block;margin-bottom:7px}.life-flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:20px 0}
+.life-node{padding:12px 15px;border-radius:14px;background:#fff;border:1px solid rgba(90,70,120,.16);text-align:center;font-weight:700}
+.life-arrow{font-size:20px;opacity:.6}.life-table{width:100%;border-collapse:collapse;margin:15px 0;background:#fff;border-radius:16px;overflow:hidden}
+.life-table th,.life-table td{padding:11px;border-bottom:1px solid rgba(90,70,120,.1);text-align:right;vertical-align:top}.life-table th{font-weight:800}
+.life-v2 .danger{border-right:4px solid #c96b6b;background:#fff8f8}.life-v2 .safe{border-right:4px solid #6b9a7a;background:#f7fbf8}.life-v2 .gold{border-right:4px solid #b08a43;background:#fffaf1}
+.life-v2 .bigline{font-size:1.12rem;font-weight:800;padding:15px 18px;border-radius:16px;background:#fff;margin:12px 0}.life-v2 ol{padding-right:24px}.life-v2 li{margin:8px 0}
+.life-v2 .mini{font-size:.9em;opacity:.78}.life-v2 .script{padding:15px 18px;border-radius:16px;background:#faf8ff;border:1px solid rgba(90,70,120,.12);margin:10px 0}
+
+/* ===== صفحة أرجّع لمريم: الرعاية الذاتية وقت عدم التلبية ===== */
+.self-return{margin:28px 0;padding:24px;border:1px solid rgba(90,70,120,.16);border-radius:24px;background:linear-gradient(180deg,rgba(255,250,252,.98),rgba(255,255,255,.98));box-shadow:0 8px 30px rgba(50,40,70,.06)}
+.self-return .hero{background:linear-gradient(135deg,var(--rose-soft),var(--accent-soft));border:1px solid var(--border);border-radius:20px;padding:20px;margin-bottom:18px}
+.self-return .hero .big{font-size:21px;font-weight:900;line-height:1.85;margin:0 0 6px}
+.self-return .sr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+.self-return .sr-card{background:var(--card);border:1px solid var(--border);border-radius:17px;padding:15px;line-height:1.85}
+.self-return .sr-card b{display:block;margin-bottom:5px}
+.self-return .sr-card.pink{background:#fff8fb;border-right:4px solid var(--rose)}
+.self-return .sr-card.green{background:#f7fbf8;border-right:4px solid #6b9a7a}
+.self-return .sr-card.gold{background:#fffaf1;border-right:4px solid #b08a43}
+.self-return .sr-card.gray{background:#fafafa;border-right:4px solid #999}
+.self-return .sr-bigline{font-size:1.12rem;font-weight:850;padding:16px 18px;border-radius:17px;background:#fff;border:1px solid var(--border);margin:15px 0}
+.self-return .sr-flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:18px 0}
+.self-return .sr-node{padding:11px 14px;border-radius:14px;background:#fff;border:1px solid var(--border);text-align:center;font-weight:750}
+.self-return .sr-arrow{opacity:.55;font-size:20px}
+.self-return .sr-form{background:var(--card);border:2px solid var(--rose);border-radius:18px;padding:18px;margin:18px 0}
+.self-return .sr-form label{display:block;font-weight:750;font-size:14px;margin:12px 0 5px}
+.self-return .sr-form input[type=text],.self-return .sr-form textarea,.self-return .sr-form select{width:100%;font-family:inherit;font-size:15px;background:var(--bg);color:var(--ink);border:1px solid var(--border);border-radius:10px;padding:9px 12px;box-sizing:border-box}
+.self-return .sr-form textarea{min-height:80px;resize:vertical}
+.self-return .sr-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.self-return .sr-btn{border:0;border-radius:12px;padding:10px 15px;font-family:inherit;font-weight:800;cursor:pointer;background:var(--accent);color:#fff}
+.self-return .sr-btn.alt{background:var(--rose)}
+.self-return .sr-btn.light{background:#eee;color:var(--ink)}
+.self-return .sr-result{display:none;margin-top:16px;border-radius:17px;padding:16px;background:#fff;border:1px solid var(--border)}
+.self-return .sr-result.show{display:block}
+.self-return .sr-result .decision{font-size:1.08rem;font-weight:850;padding:14px;border-radius:14px;background:#f7fbf8;border-right:4px solid #6b9a7a;margin-top:10px}
+.self-return .sr-script{padding:14px 16px;border-radius:15px;background:#faf8ff;border:1px solid var(--border);margin:10px 0}
+@media(max-width:760px){.self-return{padding:17px}.self-return .hero .big{font-size:18px}}
+
+/* ===== صفحة قراءة الزوج: السلوك قبل الصفات ===== */
+.hub2{margin:28px 0;padding:24px;border:1px solid rgba(90,70,120,.16);border-radius:24px;background:linear-gradient(180deg,rgba(250,248,255,.96),rgba(255,255,255,.98));box-shadow:0 8px 30px rgba(50,40,70,.06)}
+.hub2 .hero{background:linear-gradient(135deg,var(--accent-soft),var(--rose-soft));border:1px solid var(--border);border-radius:18px;padding:18px 20px;margin-bottom:18px}
+.hub2 .hero .big{font-size:20px;font-weight:900;line-height:1.8;margin:0 0 5px}
+.hub2 .rule{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.hub2 .rule>div{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px 14px;font-size:13.5px}
+.hub2 .rule b{display:block;color:var(--accent);margin-bottom:4px}
+.hub2-form{background:var(--card);border:2px solid var(--accent);border-radius:18px;padding:18px;margin:18px 0}
+.hub2-form label{display:block;font-weight:700;font-size:14px;margin:12px 0 5px}
+.hub2-form label small{font-weight:400;color:var(--muted)}
+.hub2-form input[type=text],.hub2-form textarea,.hub2-form select{width:100%;font-family:inherit;font-size:15px;background:var(--bg);color:var(--ink);border:1px solid var(--border);border-radius:10px;padding:9px 12px}
+.hub2-form textarea{min-height:75px;resize:vertical;line-height:1.8}
+.hub2-range{display:grid;grid-template-columns:1fr 50px;gap:10px;align-items:center}
+.hub2-range output{font-size:20px;font-weight:900;color:var(--rose);text-align:center}
+.hub2-checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:7px;margin-top:7px}
+.hub2-checks label{font-weight:400;font-size:13.5px;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:8px 10px;margin:0;cursor:pointer}
+.hub2-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.hub2-btn{font-family:inherit;border:none;border-radius:20px;padding:8px 16px;background:var(--accent);color:var(--on-accent);cursor:pointer;font-size:14px}
+.hub2-btn.alt{background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent)}
+.hub2-btn.warn{background:var(--warn-soft);color:var(--warn);border:1px solid var(--warn)}
+.hub2-result{display:none;background:var(--accent-soft);border:1px solid var(--accent);border-radius:16px;padding:15px 17px;margin:14px 0}
+.hub2-result.show{display:block}
+.hub2-score{font-size:26px;font-weight:900;color:var(--rose);margin:4px 0}
+.hub2-decision{background:var(--card);border:1px solid var(--border);border-right:4px solid var(--rose);border-radius:12px;padding:11px 14px;margin-top:10px}
+.hub2-table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px}
+.hub2-table th,.hub2-table td{border:1px solid var(--border);padding:8px 9px;text-align:right;vertical-align:top}
+.hub2-table th{background:var(--accent-soft);color:var(--accent)}
+.hub2-table td.num{text-align:center;font-weight:900;white-space:nowrap}
+.hub2-entry{border:1px solid var(--border);border-right:4px solid var(--accent);background:var(--card);border-radius:14px;padding:13px 15px;margin:10px 0}
+.hub2-entry .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+.hub2-entry .pill{display:inline-block;background:var(--rose-soft);color:var(--rose);border-radius:20px;padding:2px 9px;margin-inline-start:4px}
+.hub2-empty{color:var(--muted);font-size:13.5px;padding:10px 0}
+.hub2-note{background:var(--bg);border:1px dashed var(--border);border-radius:12px;padding:11px 13px;font-size:13px;color:var(--muted);margin:12px 0}
+.hub2-decision-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.hub2-decision-grid>div{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:11px 13px;font-size:13.5px}
+.hub2-decision-grid b{display:block;color:var(--accent);margin-bottom:4px}
+@media(max-width:700px){.hub2 .rule{grid-template-columns:1fr}.hub2{padding:17px}.hub2-table{font-size:12px}}
+
 </style>
 </head>
 <body>
@@ -404,6 +488,9 @@ table.sheet td{height:44px}
 <button data-t="p5">🌫️ جزء "الوجود"</button>
 <button data-t="p6">💔 الوعود المكسورة</button>
 <button data-t="p7">⚖️ المقارِن</button>
+<button data-t="life-v2">🌱 أعيش بدون بقاء · أبني حياتي</button>
+<button data-t="husband-log">💍 قراءة زوجي · السلوك والقرار</button>
+<button data-t="self-return">🛑 صار تريجر؟ تعالي هني</button>
 <button data-t="p8">🔥 حنّونو</button>
 <button data-t="p9">🍦 جزء القهر</button>
 <button data-t="p10">🛡️ الحامي الصغير</button>
@@ -2021,6 +2108,106 @@ table.sheet td{height:44px}
 
 </section>
 
+<section id="life-v2" class="life-v2">
+<span class="badge">🧭 خطة أساسية · الخروج من وضع البقاء</span>
+<h2>🌱 مريم تبني حياة — مو تنتظر حسين عشان تبدأ</h2>
+<div class="bigline">الهدف الجديد: <b>مو أني ما أتأثر.</b> الهدف أني إذا تأثرت، ما أترك نفسي، وما أوقف حياتي، وما أحوّل كل يوم إلى مشروع لمراقبة حسين.</div>
+<p>هذا القسم يجمع المشكلة التي ظهرت في أجزاء التعلّق، حنّونو، المقارن، الوجود، القهر، الحامي الصغير، ومريم الطايرة: <b>مريم صارت تعيش في وضع بقاء طويل.</b> العقل يراقب: هل نفّذ؟ هل اهتم؟ هل نسى؟ هل تغيّر؟ هل أنا مهمة؟ هل لازم أشرح؟ ثم تتعب، تهرب، تنعزل، وتنتظر أن يعود الـSelf قبل أن تبدأ حياتها.</p>
+
+<h3>🧠 الخريطة الكبرى: شلون أطلع من البقاء؟</h3>
+<div class="life-flow"><div class="life-node">تهديد/توقع خيبة</div><div class="life-arrow">→</div><div class="life-node">مراقبة حسين</div><div class="life-arrow">→</div><div class="life-node">حنّونو + التعلّق</div><div class="life-arrow">→</div><div class="life-node">شرح/مطاردة/تحليل</div><div class="life-arrow">→</div><div class="life-node">إنهاك</div><div class="life-arrow">→</div><div class="life-node">هروب/سرير/طيران</div></div>
+<div class="life-flow"><div class="life-node">ألاحظ التفعيل</div><div class="life-arrow">→</div><div class="life-node">أهدّي جسمي</div><div class="life-arrow">→</div><div class="life-node">أشوف الحقيقة</div><div class="life-arrow">→</div><div class="life-node">أحمي مريم</div><div class="life-arrow">→</div><div class="life-node">أسوي خطوة من حياتي</div><div class="life-arrow">→</div><div class="life-node">الثقة بنفسي تزيد</div></div>
+
+<h3>🔑 القاعدة التي نريد زرعها</h3>
+<div class="safe bigline">أنا مو محتاجة أعرف شلون أخلي حسين يعطيني قيمتي. أنا محتاجة أعرف شلون <b>ما أترك نفسي</b> عندما لا يعطيني الشيء الذي أريده.</div>
+
+<h3>💔 "بس أنا علمته العكس"</h3>
+<div class="life-card gold"><p>ممكن تكونين فعلًا ساهمتي في نمط العلاقة: كثرة المطاردة، الشرح، التذكير، أو تحمل أشياء كثيرة قد تكون علّمت العلاقة أن مريم ستدفع وتتحمل أكثر.</p><p><b>لكن هذا لا يعني أنك مسؤولة عن كل سلوك يصدر منه الآن.</b></p><p>الخطوة الصحية ليست: "أعلّمه من جديد بأي ثمن." وليست: "أنا خربت كل شيء."</p><p>هي: <b>"من اليوم أغيّر الجزء الذي يقع تحت مسؤوليتي: طريقة طلبي، حدودي، استجابتي، وترتيب حياتي."</b></p></div>
+
+<h3>🛡️ بروتوكول "ما أخذل مريم"</h3>
+<div class="life-grid">
+<div class="life-card"><b>1 · أصدقها</b><span>"أنا متضايقة. هذا مهم عندي." لا أحتاج أن أثبت أن شعوري منطقي لشخص آخر.</span></div>
+<div class="life-card"><b>2 · أرى الواقع</b><span>"طلبت. قال أوكي. هل حصل الشيء أم لا؟" بدون قراءة أفكار.</span></div>
+<div class="life-card"><b>3 · لا ألاحق الأمان</b><span>إذا كنت أريد التذكير فقط لأنني خائفة، أوقف المطاردة مؤقتًا.</span></div>
+<div class="life-card"><b>4 · لا أعاقب</b><span>لا اختبار، لا عقاب صامت، لا محاولة لجعله يشعر بالألم الذي أشعر به.</span></div>
+<div class="life-card"><b>5 · أحمي مريم بقرار</b><span>أعيد ترتيب توقعي، أضع حدًا، أغير الخطة، أو أؤجل نقاشًا حتى أهدأ.</span></div>
+<div class="life-card"><b>6 · أرجع للحياة</b><span>بعد تسجيل الحقيقة، أسوي شيئًا يخص مريم بدل أن أبقى معلقة عليه.</span></div>
+</div>
+
+<h3>📌 إذا قال "أوكي" وما سوى الشيء</h3>
+<table class="life-table"><thead><tr><th>المرحلة</th><th>ما أفعل</th><th>ما لا أفعل</th></tr></thead><tbody>
+<tr><td>الآن ما زال الوقت موجودًا</td><td>أنتظر وأترك الواقع يجيب.</td><td>لا أرسل تذكيرات متكررة فقط لأهدئ خوفي.</td></tr>
+<tr><td>انتهى الوقت ولم يحصل</td><td>"الشي اللي اتفقنا عليه ما صار. بترتب أموري على هذا الأساس."</td><td>لا أبدأ محكمة عن قيمتي.</td></tr>
+<tr><td>قال "نسيت"</td><td>"فهمت. بالنسبة لي هذا الشي مهم، وإذا تكرر بحتاج أتعامل معاه بطريقة مختلفة."</td><td>لا أشرح 50 مرة لماذا النسيان يؤذيني.</td></tr>
+<tr><td>قلب الموضوع علي</td><td>"ممكن نتكلم عن هذا، لكن الحين أنا أتكلم عن الاتفاق اللي ما صار."</td><td>لا أدافع عن شخصيتي بدل الموضوع.</td></tr>
+<tr><td>تكرر النمط</td><td>أسجله كـ<b>معلومة عن النمط</b> وأعيد تقييم ما أعتمد عليه في حياتي.</td><td>لا أعتبره فشلًا شخصيًا.</td></tr>
+</tbody></table>
+<div class="script"><b>جملة الحدود الأساسية:</b><br>"الشي اللي اتفقنا عليه ما صار، فبترتب أموري على هذا الأساس. إذا عندك سبب أو تغيير في الاتفاق قله لي."</div>
+<div class="script"><b>إذا بدأ يلف الموضوع:</b><br>"أفهم إن عندك نقطة ثانية. بس أنا ما أبي أضيع أصل الموضوع. نتكلم فيها بعدين."</div>
+
+<h3>🔥 حنّونو: من "لازم أعلمه" إلى "أنا أراقب الواقع"</h3>
+<div class="danger life-card"><p><b>حنّونو القديم:</b> "إذا ما علمته، هو ما بيعرف. وإذا ما عرف، أنا السبب. وإذا أنا السبب، لازم أشرح أكثر."</p><p><b>الدور الجديد:</b> "أنتِ مو مطالبة بتربية شخص بالغ على حساب جهازچ العصبي. قولي طلبچ بوضوح، راقبي الاستجابة، وساعدي مريم في اتخاذ قرارها."</p></div>
+<div class="safe life-card"><p><b>رسالة حنّونو الجديدة:</b></p><p class="bigline">"أنا ما راح أخلي مريم تنهان، وما راح أخليها تحرق نفسها عشان تثبت أنها تستحق. أنا بحميها بالوضوح، والحدود، والاختيارات."</p></div>
+
+<h3>🔥 الجزء الذي يعاقب لأنه يخاف الرفض</h3>
+<p>هذا اسم عمل مؤقت، وليس تشخيصًا. وظيفته المحتملة: <b>إذا لم أعاقب أو أضغط، سيصبح عدم اهتمامه دليلًا على أنني ضعيفة أو غير مهمة.</b> لذلك يستخدم الغضب أو الانسحاب أو الاختبار حتى لا تشعر مريم بأنها الطرف الذي تم رفضه.</p>
+<div class="life-flow"><div class="life-node">خوف الرفض</div><div class="life-arrow">→</div><div class="life-node">"لازم أسوي شيء قوي"</div><div class="life-arrow">→</div><div class="life-node">عقاب/ضغط/اختبار</div><div class="life-arrow">→</div><div class="life-node">راحة مؤقتة</div><div class="life-arrow">→</div><div class="life-node">مراقبة جديدة</div></div>
+<div class="safe bigline">"إذا لم يفعل، هذا يخبرني شيئًا عنه. لا يخبرني أنني بلا قيمة. وأنا أستطيع أن أحمي نفسي من المعلومة بدون أن أحرق نفسي بسببها."</div>
+
+<h3>🧸 جلسة IFS قصيرة للجزء الخائف من الرفض</h3>
+<ol><li>اجلسي أو تمددي كما أنتِ. لا تحاولين الوصول إلى حالة مثالية.</li><li>قولي: <b>"في جزء فيني خايف إذا ما ضغطنا بننرفض."</b></li><li>لاحظي مكانه في الجسم فقط.</li><li>قولي له: <b>"أنا ما راح أشيلچ ولا أتخلص منچ. أبي أفهمچ."</b></li><li>اسأليه: <b>"شنو تتوقعين يصير لو ما عاقبنا ولا لاحقنا؟"</b></li><li>لا تجبريه على إجابة. إذا جاء خوف: اسمعيه.</li><li>اسأليه: <b>"شنو تحاولين تمنعين مريم من الشعور به؟"</b></li><li>قولي: <b>"أنا مستعدة أحمي مريم، لكن بطريقة ما تكسرها."</b></li><li>انهي الجلسة قبل الإنهاك. الهدف علاقة وثقة، مو استخراج ذكرى.</li></ol>
+
+<h3>🛏️ بروتوكول "أنا ميتة خوف وما أقدر أقوم من السرير"</h3>
+<p class="mini">هذا ليس اختبار قوة. عندما يكون الجسم في تجمّد/استنفار، المطلوب تصغير المهمة.</p>
+<div class="life-grid">
+<div class="life-card"><b>0–30 ثانية</b><span>لا تقولي "لازم أعيش". قولي: "أنا هنا. ما عندي قرار الآن."</span></div>
+<div class="life-card"><b>30–60 ثانية</b><span>حركي أصابع القدمين واليدين. لا تحتاجين تشعرين بالأمان الكامل.</span></div>
+<div class="life-card"><b>دقيقة 1–2</b><span>اجلسي فقط. لا تقومين بعد.</span></div>
+<div class="life-card"><b>دقيقة 2–3</b><span>اشربي ماء أو اغسلي وجهچ.</span></div>
+<div class="life-card"><b>دقيقة 3–5</b><span>قومي إلى مكان آخر لمدة دقيقتين فقط.</span></div>
+<div class="life-card"><b>بعدها</b><span>اختاري "مهمة حياة" واحدة، وليس عشر مهام.</span></div>
+</div>
+<div class="safe bigline">الهدف ليس أن أكون سعيدة قبل أن أقوم. <b>أقوم بخطوة صغيرة حتى يتعلم جسمي أن الحياة ما توقفت.</b></div>
+
+<h3>🌷 شلون أفرّح مريم وهي ما تعرف شنو تبي؟</h3>
+<p>لا تسألين "شنو تبين من حياتچ؟" وأنتِ منهكة. هذا سؤال كبير جدًا.</p>
+<table class="life-table"><thead><tr><th>بدل السؤال الكبير</th><th>اسألي</th></tr></thead><tbody>
+<tr><td>شنو أبي؟</td><td>شنو ما أبيه الآن؟</td></tr><tr><td>شنو يسعدني؟</td><td>شنو يخفف عني 1%؟</td></tr><tr><td>شنو شغفي؟</td><td>شنو فضولي تجاهه ولو قليل؟</td></tr><tr><td>شنو حياتي المثالية؟</td><td>شنو الشيء الصغير اللي أبيه في هذا الأسبوع؟</td></tr><tr><td>شلون أدلع نفسي؟</td><td>لو "خاطري" معلومة، شنو تقول اليوم؟</td></tr>
+</tbody></table>
+<div class="life-grid"><div class="life-card"><b>رعاية</b><span>شاور، كريم، عطر، ملابس مريحة، أكل تحبينه.</span></div><div class="life-card"><b>حواس</b><span>موسيقى، شمس، مشي، قهوة/شاي، ترتيب زاوية.</span></div><div class="life-card"><b>فضول</b><span>معلومة، مهارة، كتاب، فيديو تعليمي، شيء جديد.</span></div><div class="life-card"><b>لذة بلا علاج</b><span>شيء لا يحتاج أن "يصلحچ". مجرد شيء لطيف.</span></div></div>
+
+<h3>🏗️ خطة بناء حياة: 30 يوم</h3>
+<div class="life-grid">
+<div class="life-card"><b>الأسبوع 1 · أرجع للحياة</b><span>ماء + أكل منتظم قدر الإمكان + ضوء/هواء + حركة قصيرة + خروج من السرير حتى لو لدقائق + اتصال صغير بالبنات. لا نبحث عن هوية كاملة.</span></div>
+<div class="life-card"><b>الأسبوع 2 · أعرف مريم</b><span>كل يوم سطر واحد: "عجبني..." / "ما عجبني..." / "خاطري..." / "رأيي..." بدون سؤال حسين.</span></div>
+<div class="life-card"><b>الأسبوع 3 · أبني 3 مسارات</b><span>اختاري مسارًا اجتماعيًا، ومسار طموح/عمل، ومسار جسد/صحة. خطوة صغيرة جدًا في كل مسار.</span></div>
+<div class="life-card"><b>الأسبوع 4 · أثبت الاختيار</b><span>كرري الخطوات التي اكتشفتِ أنها تشبهچ. الهوية تتكون من أفعال متكررة، مو من شعور مفاجئ.</span></div>
+</div>
+
+<h3>🧭 ترتيب اليوم الجديد</h3>
+<div class="life-flow"><div class="life-node">أنا</div><div class="life-arrow">→</div><div class="life-node">جسمي</div><div class="life-arrow">→</div><div class="life-node">بناتي/بيتي</div><div class="life-arrow">→</div><div class="life-node">شيء يخص مريم</div><div class="life-arrow">→</div><div class="life-node">العلاقة</div></div>
+<p>العلاقة تبقى جزءًا من اليوم، <b>مو مركز اليوم كله.</b> كل يوم لازم يوجد شيء واحد على الأقل لا يعتمد على مزاج حسين ولا على تنفيذه.</p>
+
+<h3>📓 دفتر "أنا موجودة"</h3>
+<div class="life-card"><p>مرة واحدة يوميًا، خمس دقائق فقط:</p><ul><li>اليوم جسمي قال: ______</li><li>أنا ما أبي: ______</li><li>أنا أبي 1%: ______</li><li>رأيي أنا: ______</li><li>شيء فعلته بنفسي: ______</li><li>شيء لطيف أعطيته لمريم: ______</li></ul><p><b>ممنوع:</b> تقييم هل اليوم كان ناجحًا أو فاشلًا.</p></div>
+
+<h3>🚫 أشياء نوقفها كعلاج للبقاء</h3>
+<div class="danger life-card"><ul><li>مراقبة حسين طوال اليوم لمعرفة هل سيفعل أم لا.</li><li>التذكير المتكرر فقط لتهدئة الخوف.</li><li>اختبار الحب: "بشوف إذا بيسوي من نفسه."</li><li>العقاب أو الانسحاب بهدف جعله يشعر.</li><li>إعادة نفس الشرح حتى تشعرين أن كلامچ أصبح "مقبولًا".</li><li>اتخاذ قرار كبير وأنتِ في أعلى تفعيل.</li><li>اعتبار الراحة أو النوم فشلًا تلقائيًا؛ الراحة تصبح مشكلة عندما تتحول إلى هروب مستمر من الحياة.</li></ul></div>
+
+<h3>🌱 أشياء نريد تكبيرها</h3>
+<div class="safe life-card"><ul><li>ملاحظة الواقع بدل توقعه.</li><li>رعاية مريم قبل البحث عن استجابة من شخص آخر.</li><li>حدود قصيرة بدل محاكمات طويلة.</li><li>أفعال صغيرة مستقلة عن الزوج.</li><li>تواصل اجتماعي تدريجي مع أشخاص تشعر معهم مريم بدرجة مقبولة من الأمان.</li><li>طموح ومهارات واهتمامات لا علاقة لها بقيمتها كزوجة.</li><li>القدرة على تحمل "ما أعرف" بدون مطاردة الإجابة.</li></ul></div>
+
+<h3>❤️ تعريف النجاح الجديد</h3>
+<div class="gold bigline">نجاح مريم اليوم ليس: "حسين تغيّر." وليس: "ما تأثرت." وليس: "كنت قوية."<br><br><b>نجاح مريم:</b> "تأثرت، سمعت نفسي، رأيت الواقع، ما هجرت نفسي، وسويت خطوة من حياتي."</div>
+
+<h3>🧩 إذا شعرتِ: "أنا ما عندي حياة"</h3>
+<p>لا تحاولين اختراع حياة كاملة. ابدئي بأربع لبنات:</p>
+<div class="life-grid"><div class="life-card"><b>أنا كشخص</b><span>ذوق، جسم، راحة، فضول، رأي.</span></div><div class="life-card"><b>أنا كأم</b><span>وجود بسيط مع البنات، وليس أداء الأم المثالية.</span></div><div class="life-card"><b>أنا كإنسانة لها مستقبل</b><span>تعلم، عمل/مشروع، مهارة، هدف.</span></div><div class="life-card"><b>أنا اجتماعيًا</b><span>علاقة واحدة آمنة نسبيًا تُبنى بالتدريج، لا شبكة كاملة دفعة واحدة.</span></div></div>
+
+<h3>⚠️ ملاحظة مهمة</h3>
+<div class="life-card"><p>هذه الخطة أداة تنظيم وتأمل وليست تشخيصًا أو بديلًا عن علاج نفسي. إذا استمر عدم القدرة على القيام بالمهام الأساسية، أو صار النوم/الأكل/العناية بالنفس متعطلًا بشكل شديد، فالدعم المهني المباشر مهم جدًا. الهدف ليس أن تتحملي أكثر وحدچ؛ الهدف أن يصير عندچ دعم وأدوات وحياة أوسع من حلقة العلاقة.</p></div>
+</section>
+
 <!-- PART 8 -->
 <section id="p8">
 <span class="badge">جزء 8 من 11 · مرتبط بجزء 1</span>
@@ -2455,6 +2642,373 @@ table.sheet td{height:44px}
 </section>
 
 <!-- DIAGRAM -->
+
+<section id="self-return" class="self-return">
+<span class="badge">🛑 صفحة الإسعاف وقت التريجر · تعالي هني أول</span>
+<h2>🛑 صار تريجر؟ تعالي هني</h2>
+
+<div class="hero">
+<p class="big">مو مطلوب منچ توقفين الشعور. المطلوب: <b>ما تتركين مريم وهي تشعر.</b></p>
+<p>إذا انجرحتي، خفتي، قارنتي، أو حسّيتي إن ابتعاد حسين نقص من قيمتچ: <b>لا تحلين العلاقة أولًا. وقفي مع مريم أولًا.</b></p>
+</div>
+
+<div class="sr-bigline">الجملة الأساسية: <b>«أنا محتاجة، وأقدر أتألم من عدم حصولي على احتياجي، لكن ما أترك مريم في نفس اللحظة.»</b></div>
+
+<div class="sr-alert">
+<b>⚠️ قبل أي تحليل:</b> إذا كنتِ في موجة قوية، لا تحاولين الآن تعرفين هل يحبچ، ليش تصرف، هل أختچ أحسن، هل أنتي جميلة، أو شنو داخل رأسه. <b>هذي أسئلة محفوظة، مو أسئلة اللحظة.</b> أول وظيفة: مرافقة مريم.
+</div>
+
+<h3>🧠 ليش أعرف الكلام من قبل، والحين ما أقدر أطبقه؟</h3>
+<div class="sr-card">
+<p>لأن المشكلة مو نقص اقتناع. أنتِ وقت التريجر تعرفين إن المفروض توقفين مع نفسچ، لكن الجهاز اللي تعوّد على الهروب يشتغل أسرع من قدرتچ على التفكير.</p>
+<p>يعني مو: <b>«أنا ما أعرف أوقف ويا روحي.»</b></p>
+<p>الأقرب: <b>«أنا ما تعودت أتحمل وجودي مع مشاعري بدون ما أسوي شيئًا يخلصني منها.»</b></p>
+<p>والهروب مو بس تشتيت. أحيانًا <b>التفكير الزائد والتحليل نفسه يكون هروبًا من الإحساس الأصلي.</b></p>
+</div>
+
+<div class="sr-grid">
+<div class="sr-card pink"><b>قبل</b>انوجعت → قارنت → حللت زوجي → راقبته → بحثت عن دليل → طلبت طمأنة → إذا ما حصلتها انهرت أكثر.</div>
+<div class="sr-card green"><b>المهارة الجديدة</b>انوجعت → أوقف → أشوف مريم → أتحمل معها الوجع → أفصل الواقع عن القصة → أعطيها رعاية → بعد ما أهدأ أقرر.</div>
+</div>
+
+<h3>🪷 شنو يعني «أوقف ويا روحي»؟</h3>
+<div class="sr-card">
+<p>مو معناها:</p>
+<ul>
+<li>أقنع نفسي إن حسين يحبني.</li>
+<li>أقول «أنا جميلة» غصب.</li>
+<li>أمنع نفسي من الزعل.</li>
+<li>أقول «ما أحتاجه» وأنا فعلًا أحتاج قربه.</li>
+<li>أصير قوية وما أتأثر.</li>
+<li>أحلل زوجي لين ألقى تفسير يريحني.</li>
+</ul>
+<p>الوقوف ويا روحچ يعني: <b>لما تنجرحين، ما تتركين مريم وتروحين تركضين تدورين على شيء يسكّن الجرح.</b></p>
+</div>
+
+<div class="sr-bigline">«مريم تتألم، ومريم لا تترك مريم.»</div>
+
+<h3>🚦 أول علامة: «أوكي، أنا تريغرت»</h3>
+<div class="sr-card gold">
+<p>أول ما تحسين بأي من هذي العلامات:</p>
+<ul>
+<li>قلبچ يعورچ أو تبين تبكين.</li>
+<li>تبين تقارنين.</li>
+<li>تبين تعرفين شنو يفكر.</li>
+<li>تبين تسألينه أو تعيدين الطلب.</li>
+<li>تبين تشوفين إذا يحبچ.</li>
+<li>تحسين إنچ أقل أو مو مرغوبة.</li>
+<li>تحسين إن لازم تعرفين «ليش» فورًا.</li>
+</ul>
+<p class="quote2"><b>قولي: «أوكي. مريم تريغرت. الحين مو وقت الحكم.»</b></p>
+<p>لا تقولين «أنا قاعدة أبالغ»، ولا تحاولين تطفين الشعور. فقط سمّي الحالة.</p>
+</div>
+
+<h3>🫂 المرحلة 1 · أوقفي المطاردة</h3>
+<div class="sr-card">
+<p>إذا جاءچ اندفاع:</p>
+<ul>
+<li>أعيد الطلب فورًا.</li>
+<li>أسأل: «ليش؟» للمرة العاشرة.</li>
+<li>أراقب نبرته ووجهه.</li>
+<li>أبحث عن دليل إنه يحبني أو ما يحبني.</li>
+<li>أقارن نفسي بأختي.</li>
+<li>أقرر إن العلاقة انتهت.</li>
+</ul>
+<p><b>وقفي فقط.</b> مو عقابًا له، ومو عشان تثبتين إنچ ما تحتاجينه. وقفي لأن مريم الآن متأذية، وإعادة الطلب قد تتحول إلى اختبار مؤلم:</p>
+<p class="quote2">«أطلب → أخاف الرفض → أطلب مرة ثانية → أراقب النبرة → إذا رفض أتألم أكثر.»</p>
+<p>قولي: <b>«أنا تريغرت. ما راح أحل الموضوع وأنا متأذية.»</b></p>
+</div>
+
+<h3>💗 المرحلة 2 · لا تهربين من الشعور، ولا تدخلين داخله</h3>
+<div class="sr-card">
+<p>لا تحاولين إزالة الشعور بالقوة. وفي نفس الوقت لا تجلسين داخله وتحولين كل إحساس إلى قصة.</p>
+<p>مثال: بدل ساعتين من:</p>
+<p class="quote2">«ليش زوج أختي يسوي كذا؟ ليش زوجي ما يسوي؟ هل لأنه ما يحب نفسه؟ هل لأنه يخاف من أهله؟ هل هو نرجسي؟ هل يشوفني ناقصة؟»</p>
+<p>روحي للسؤال الأساسي:</p>
+<p><b>«مريم شنو حاسة فيه الحين؟»</b></p>
+<p>يمكن تقول: «مكسورة»، «خايفة»، «مو مرغوبة»، «أبي أحد يختارني»، «أغار»، «أبي أحد يحس فيني».</p>
+<p><b>ولا تصلحين الشعور.</b> فقط سمّيه.</p>
+</div>
+
+<h3>🫶 المرحلة 3 · حطي جسمچ مع مريم</h3>
+<div class="sr-card">
+<p>إذا تحسين إنچ «ما تقدرين توقفين وياها»، لا تبدئين بالكلام. <b>ابدئي بالجسم.</b></p>
+<ol>
+<li>اقعدي في مكان آمن.</li>
+<li>حطي رجلچ على الأرض.</li>
+<li>خذي نفسًا طبيعيًا؛ مو لازم نفسًا عميقًا بالقوة.</li>
+<li>حطي يدچ على صدرچ أو ذراعچ إذا كان هذا مريحًا.</li>
+<li>قولي ببطء:</li>
+</ol>
+<div class="sr-script"><b>«أنا معاج.»</b><br><b>«ما يحتاج نحل كل شيء الحين.»</b><br><b>«أدري إنچ خايفة.»</b><br><b>«أدري إنچ تحسين إن قيمتچ نقصت.»</b><br><b>«بس أنا ما راح أتركچ عشان هالإحساس.»</b></div>
+<p>لاحظي: مو لازم تقولين «قيمتي ما نقصت!» إذا عقلچ ما يصدقها. تقدرين تقولين:</p>
+<p class="quote2"><b>«حتى لو تحسين إن قيمتچ نقصت، أنا ما راح أتركچ.»</b></p>
+</div>
+
+<h3>⏱️ تمرين 90 ثانية — أول تدريب حقيقي</h3>
+<div class="sr-card green">
+<p>لأن نفسچ متعودة على الهروب، لا تطلبين منها تجلس مع الألم ساعة. ابدئي بـ <b>90 ثانية فقط.</b></p>
+<ol>
+<li>«أنا متأذية.»</li>
+<li>«ما راح أحل الموضوع الحين.»</li>
+<li>«أنا معاج يا مريم.»</li>
+<li>«أدري إنچ تبين حنان/أمان/قرب.»</li>
+<li>«خلينا نعدي هالدقيقة بدون ما نترك بعض.»</li>
+</ol>
+<p>بعدها سوي شيئًا جسديًا بسيطًا. مع الوقت، إذا قدرتِ، زيديها إلى 5 دقائق ثم 10. <b>أنتِ تدربين عضلة، مو تختبرين إذا عندچ قوة أو لا.</b></p>
+</div>
+
+<h3>🔎 المرحلة 4 · اسألي مريم سؤالًا واحدًا فقط</h3>
+<div class="sr-card gold">
+<p><b>«مريم، شنو كنتِ محتاجة منه فعلًا؟»</b></p>
+<p>لا تخلطين الفعل بالاحتياج.</p>
+<p>مثلاً: «كنت أبيه يحوس في شعري» = <b>الفعل.</b></p>
+<p>لكن تحته يمكن يكون: حنان، قرب، اهتمام، إحساس إني غالية، إحساس إني مختارة، دلال، أو مبادرة.</p>
+<p class="quote2"><b>«أنا كنت أبي الحنان، مو مجرد حركة في شعري.»</b></p>
+</div>
+
+<h3>🌷 المرحلة 5 · أعطي مريم الجزء اللي تقدرين تعطينه لها</h3>
+<div class="sr-card">
+<p>هني لازم نكون صادقين: <b>ما نقدر نعطي النفس كل الأشياء اللي تحتاجها من الزواج.</b> الحميمية الزوجية، الحنان المتبادل، المبادرة، والشعور بأن الشريك يقترب منچ احتياجات علاقة حقيقية.</p>
+<p>لكن في لحظة الألم، تقدرين تعطين مريم <b>جزءًا من الرعاية</b> بدل ما تتركينها بالكامل.</p>
+<div class="sr-grid">
+<div class="sr-card"><b>كنت أبي اهتمامًا بشعري</b>أسرّح شعري، أرتبه، آخذ دشًا، أحط كريمًا، وأسوي عناية صغيرة.</div>
+<div class="sr-card"><b>كنت أبي أحد يهتم فيني</b>أهتم بجسمي وراحتي، وآخذ مساعدة من شخص آمن إذا كان مناسبًا.</div>
+<div class="sr-card"><b>كنت أبي حنانًا</b>أسمح لنفسي أبكي، أحتوي جسمي، أجلس بهدوء، وأعطي نفسي كلامًا لطيفًا.</div>
+<div class="sr-card"><b>كنت أبي أحد يختارني</b>أختار مريم في قرار صغير: «اليوم ما راح أذلها عشان تنتزع اهتمامًا.»</div>
+</div>
+<p><b>مو كتعويض عن الزوج.</b> كإشارة للجهاز الداخلي: «أنا ما تركتچ.»</p>
+</div>
+
+<h3>👁️ المرحلة 6 · ارجعي للواقع: أربع خانات</h3>
+<div class="sr-grid">
+<div class="sr-card pink"><b>1 · الواقع</b>«طلبت منه يحوس في شعري. قال لا لأنه خاف ينام قبل البنات.»<br><small>هذا ما حصل، كما هو.</small></div>
+<div class="sr-card green"><b>2 · الشعور</b>«انوجعت وحسيت إني مو غالية أو مو واجد مهمة.»<br><small>هذا أثر الموقف عليچ.</small></div>
+<div class="sr-card gold"><b>3 · التفسير</b>«إذن قيمتي صفر عنده.»<br><small>هذه قصة/استنتاج مؤلم. مو حقيقة ثبتت من الموقف وحده.</small></div>
+<div class="sr-card gray"><b>4 · القرار</b>«شنو أحتاج أسوي الآن حتى ما أترك مريم؟ وشنو أحتاج أراقبه مع الوقت؟»</div>
+</div>
+
+<div class="sr-alert"><b>قاعدة:</b> الشعور حقيقة من ناحية إنچ شعرتِ به. لكن <b>التفسير مو بالضرورة حقيقة</b>. تقدرين تصدقين ألمچ بدون ما تصدقين كل استنتاج طلع من الألم.</div>
+
+<h3>🚫 لا تحاولين تعرفين داخل رأسه</h3>
+<div class="sr-card">
+<p>في لحظة التريجر، العقل يبي جوابًا عن:</p>
+<ul>
+<li>هل يحبني؟</li><li>هل يشوفني ناقصة؟</li><li>هل يشوف نفسه أقل؟</li><li>هل أهله مأثرين؟</li><li>هل هو نرجسي؟</li><li>ليش يعاملني بهالطريقة؟</li>
+</ul>
+<p>هذه ممكن تكون أسئلة للتحليل لاحقًا، لكن <b>مو لازم تعرفين داخل رأسه عشان تعرفين شنو تحتاجين تسوين.</b></p>
+<p class="quote2"><b>«أنا أسجل السلوك، مو أقرأ النية.»</b></p>
+<p>إذا رفض → معلومة. إذا بادر → معلومة. إذا أصلح → معلومة. إذا تكرر الشيء → نمط. إذا قال كلامًا حلوًا وما تبعه فعل → معلومة.</p>
+</div>
+
+<h3>⚖️ المقارنة بأختچ: شنو السؤال الحقيقي؟</h3>
+<div class="sr-card">
+<p>لما تقولين:</p>
+<p class="quote2">«هي أقل جمالًا ومع ذلك زوجها يموت فيها. ليش أنا ما أحصل هالشعور؟»</p>
+<p>أنتِ غالبًا مو قاعدة تقارنين الجمال فقط. السؤال الأعمق هو:</p>
+<p><b>«ليش هي حصلت على الشعور اللي أنا محتاجته؟»</b></p>
+<p>فلا تردين على المقارنة بـ «أنا أجمل منها». لأن هذا يبقيچ في مسابقة: وإذا شفتي وحدة أجمل، تحتاجين تثبتين مرة ثانية إنچ أفضل منها.</p>
+<p class="quote2"><b>بدل: «أنا أجمل منها.»<br>قولي: «حتى لو اليوم مو راضية عن شكلي، ما راح أستخدم هذا كسبب لأهين نفسي أو أقبل أقل مما أحتاج.»</b></p>
+</div>
+
+<h3>🧩 «إذا ابتعد عني، قيمتي نقصت» — فكّي الحلقة</h3>
+<div class="sr-flow">
+<div class="sr-node">ابتعد</div><div class="sr-arrow">→</div>
+<div class="sr-node">«أنا أقل»</div><div class="sr-arrow">→</div>
+<div class="sr-node">خوف</div><div class="sr-arrow">→</div>
+<div class="sr-node">مطاردة/مقارنة</div><div class="sr-arrow">→</div>
+<div class="sr-node">ألم أكبر</div>
+</div>
+<div class="sr-bigline">الجملة الجديدة: <b>«ابتعاده ممكن يوجعني. لكنه مو آلة قياس لقيمة مريم.»</b></div>
+<p>لا نحتاج نقول «ابتعاده ما يهمني». ممكن يهمچ جدًا. الفكرة: <b>الألم ما يتحول تلقائيًا إلى حكم على القيمة.</b></p>
+
+<h3>🛑 قاعدة «ما أحل المشكلة وأنا متروكة»</h3>
+<div class="sr-card pink">
+<p>احفظيها:</p>
+<p class="quote2"><b>«أنا ما راح أحل موضوع العلاقة وأنا في حالة أحتاج فيها أحد ينقذني من شعوري.»</b></p>
+<p>مو لأن مشاعرج غلط. لأن أول وظيفة لج في اللحظة هي <b>مرافقة مريم، مو التحقيق في الزوج.</b></p>
+</div>
+
+<h3>🌙 موقف الشعر: القرار اللي يحمي مريم</h3>
+<div class="sr-card gold">
+<p><b>الحكم على الموقف وحده:</b> لا أحتاج أطلبه مرة ثانية الليلة.</p>
+<p>مو لأن «رفضه أثبت إن العلاقة رخيصة»، ومو لأنچ لازم تمثلين القوة. ببساطة: <b>أنتِ حصلتي على إجابة لهذا الطلب.</b></p>
+<p>إعادة الطلب الآن ممكن تدخلچ في دورة: «أطلب → أخاف الرفض → أطلب مرة ثانية → أراقب نبرته».</p>
+<p>وسبب رفضه اللي قاله <b>لا يكفي وحده</b> حتى نستنتج أنه ما يشوفچ غالية. وبنفس الوقت ما نحتاج نبرره أو نقول إنه كان اهتمامًا عظيمًا.</p>
+<p class="quote2"><b>«هذا الطلب ما تحقق.»</b></p>
+<div class="sr-script"><b>قولي:</b><br>«خلاص، ما يحتاج. كنت أبيها لأن خاطري في حنان، بس الحين باهتم بنفسي. وبعدين أشوف الصورة الأكبر، مو أحكم على نفسي من هالموقف.»</div>
+</div>
+
+<h3>🚫 شنو ما نسويه في لحظة التريجر؟</h3>
+<div class="sr-grid">
+<div class="sr-card gray"><b>مو عقاب</b>ما نتعمد البرود عشان يقلق ويدورچ.</div>
+<div class="sr-card gray"><b>مو اختبار</b>ما نسوي طلبًا ثانيًا عشان نشوف «هل بيرفضني؟».</div>
+<div class="sr-card gray"><b>مو تمثيل قوة</b>ما نقول «ما أحتاجه أصلًا» إذا الحقيقة إنچ تحتاجين الحنان.</div>
+<div class="sr-card gray"><b>مو محكمة</b>ما نحول موقفًا واحدًا إلى حكم نهائي على الزواج كله.</div>
+<div class="sr-card gray"><b>مو مقارنة</b>ما نستخدم زواج أختچ كمقياس لقيمة مريم.</div>
+<div class="sr-card gray"><b>مو تشخيص</b>ما نقرر من التريجر وحده شنو شخصيته أو شنو نيته.</div>
+</div>
+
+<h3>🧠 إذا جاء الصوت: «أنا قللت من نفسي، قيمتي صفر»</h3>
+<div class="sr-bigline">«يمكن فعلًا عندي نمط من المطاردة والتنازل يحتاج يتغير. <b>لكن قيمة مريم ما تنزل إلى صفر بسبب سلوكها في علاقة.</b> اللي أقدر أغيره من اليوم هو: شنو أطلب، شلون أستجيب للرفض، شنو أعتمد عليه، وشنو ما أترك نفسي عشانه.»</div>
+
+<h3>🔁 ثلاث مراحل احفظيها لكل تريجر</h3>
+<div class="sr-grid">
+<div class="sr-card pink"><b>🛑 1 · أوقف</b>لا أطلب مرة ثانية، لا أحقق، لا أقارن، لا أراقب، ولا آخذ قرارًا عن الزواج.</div>
+<div class="sr-card green"><b>🪷 2 · أرجع لمريم</b>«شنو تحسين؟ شنو كنتِ محتاجة؟ شنو أقدر أعطيچ الحين؟ شنو الشيء اللي يثبت إني ما تركتچ؟»</div>
+<div class="sr-card gold"><b>👁️ 3 · أرجع للواقع</b>بعد ما تهدأ الموجة: «شنو حصل فعلًا؟ موقف أو نمط؟ شنو أحتاج من العلاقة؟ شنو أعتمد عليه؟»</div>
+</div>
+
+<h3>🌱 شلون أعرف إني نجحت؟</h3>
+<div class="sr-card green">
+<p>مو لما تختفي المشاعر. ومو لما ما تبكين. ومو لما تصيرين ما تحتاجين زوجچ.</p>
+<p><b>النجاح إنچ تظلين موجودة مع نفسچ.</b></p>
+<p>قبل: «رفضني → انهرت → قارنت → حللت → طلبت طمأنة → راقبت → تعبت.»</p>
+<p>بعد التدريب: <b>«رفضني → وجعني → بكيت → ما لاحقت → اهتميت بنفسي → أجلت التحليل → رجعت للواقع.»</b></p>
+<p>حتى لو ظل الألم موجودًا: <b>هذا نجاح.</b></p>
+</div>
+
+<h3>🧷 النص المختصر إذا ما قدرتِ تتذكرين شيء</h3>
+<div class="sr-script sr-script-big">
+<b>«وقف. أنا تريغرت.</b><br>
+مو لازم أعرف شنو يعني هذا عن قيمتي.<br>
+أنا موجوعة، مو ناقصة.<br>
+اللي صار صار، وما راح أركض ورا تفسير وأنا متأذية.<br>
+مريم كانت تبي حنان وقرب وأمان.<br>
+أنا أقدر أعطيها رعاية الآن، حتى لو ما أقدر أعطيها كل الشيء اللي كانت تتمناه من زوجها.<br>
+ما راح أطلب نفس الشيء مرة ثانية فقط عشان أتأكد هل يحبني.<br>
+ما راح أقارنها بأختي.<br>
+ما راح أقرر قيمتي من رد شخص في هذه اللحظة.<br>
+وبعد ما أهدأ، أرجع للواقع وأشوف النمط.<br>
+<b>الحين مهمتي مو أحل الزواج. مهمتي ما أترك مريم.»</b>
+</div>
+
+<h3>📋 سجلي اللحظة بدل ما تعيدينها في رأسچ</h3>
+<div class="sr-form">
+<label>1 · شنو كنت أبي منه فعلًا؟</label>
+<textarea id="srNeed" placeholder="مثال: كنت أبي حنان واهتمام وإحساس إني غالية ومختارة... "></textarea>
+<label>2 · شنو كان الواقع فعلًا؟ <small>بدون تفسير النية</small></label>
+<textarea id="srFact" placeholder="شنو قال؟ شنو سوى؟ شنو ما صار؟"></textarea>
+<label>3 · شنو الشعور اللي طلع في مريم؟</label>
+<textarea id="srFeeling" placeholder="خوف، رفض، غيرة، حزن، إحساس إني أقل..."></textarea>
+<label>4 · شنو القصة اللي قالها عقلي؟</label>
+<textarea id="srStory" placeholder="مثال: إذن أنا مو مهمة / أنا أقل / هو ما يحبني..."></textarea>
+<label>5 · شنو أقدر أعطي مريم الآن؟ <small>شيء واحد صغير فقط</small></label>
+<textarea id="srSelf" placeholder="مثال: أرتب شعري، آخذ دش، أجلس 5 دقائق، أبكي وأحتوي نفسي... "></textarea>
+<div class="sr-actions"><button class="sr-btn alt" id="srMake">🪷 ساعديني أطلع بقرار حامي</button><button class="sr-btn light" id="srClear">مسح</button></div>
+<div class="sr-result" id="srResult">
+<p id="srMirror"></p>
+<div class="decision" id="srDecision"></div>
+<div class="sr-script" id="srScript"></div>
+</div>
+</div>
+
+<h3>🤍 إذا صار التريجر أقوى من قدرتچ على التهدئة</h3>
+<div class="sr-card">
+<p>إذا حسّيتي إن الضغط صار شديدًا جدًا أو ظهرت أفكار بإيذاء نفسچ أو إنچ مو آمنة، <b>وقفي تمارين التحليل</b> وروحي للدعم الحقيقي: شخص آمن قريب منچ، مختص، أو مساعدة طارئة مناسبة لمكانچ. هذي مو لحظة لازم تتحملينها بروحچ.</p>
+</div>
+
+<div class="sr-card green"><b>🌱 القاعدة الأخيرة</b>
+<p>القوة مو أن حسين يخاف يفقدچ. القوة أن <b>مريم ما تخاف من فقدان نفسها</b> إذا لم تحصل على الشيء الذي تريده منه.</p>
+<p>وإذا اكتشفنا مع الوقت أن الزواج فعلًا لا يلبي احتياجات أساسية بشكل مستمر، القوة تكون في رؤية الحقيقة واتخاذ قرارات مناسبة، <b>مو في إقناع نفسچ أنچ ما تحتاجين شيئًا.</b></p>
+</div>
+</section>
+
+<section id="husband-log" class="hub2">
+<span class="badge">💍 صفحة مرجعية · نقرأ السلوك، مو النوايا</span>
+<h2>💍 قراءة زوجي: شنو يسوي؟ شنو يعني لي؟ وشنو قراري؟</h2>
+
+<div class="hero">
+<p class="big">هدفي مو أطلع بحكم «هو زين / هو سيئ».</p>
+<p>هدفي أصير واعية بالواقع: <b>شنو طلبت؟ شنو صار فعلًا؟ هل التزم؟ هل أصلح إذا أخطأ؟ وهل هذا السلوك يناسب احتياجاتي وحدودي؟</b></p>
+</div>
+
+<div class="rule">
+<div><b>🚫 ما نسجل صفات ثابتة</b>ما نكتب «نرجسي» أو «ما يحبني» كحقيقة من موقف واحد.</div>
+<div><b>🔎 نسجل أفعال قابلة للملاحظة</b>وعد، تنفيذ، تأخير، رفض، تبرير، إصلاح، مبادرة، احترام.</div>
+<div><b>🧭 القرار مبني على النمط</b>مو على أسوأ يوم، ومو على أجمل يوم.</div>
+</div>
+
+<div class="hub2-note"><b>مهم:</b> التقييم هنا مو تشخيص نفسي له، ولا محاولة لقراءة عقله. هو أداة تساعدچ تعرفين شنو تقدرين تعتمدين عليه فعلًا، وشنو تحتاجين تغيّرينه في توقعاتچ أو حدودچ أو خطتچ.</div>
+
+<h3>🧩 أولًا: جلسة موقف واحد</h3>
+<div class="hub2-form">
+<label>1 · شنو طلبتي منه؟ <small>اكتبيه بجملة بسيطة</small></label>
+<input type="text" id="hReq" placeholder="مثال: طلبت منه يسوي X اليوم">
+
+<label>2 · شنو كان رده؟ <small>الكلام الحرفي إذا تتذكرينه</small></label>
+<textarea id="hReply" placeholder="قال..."></textarea>
+
+<label>3 · شنو صار فعلًا بعد الرد؟ <small>واقعة قابلة للتصوير بكاميرا</small></label>
+<textarea id="hFacts" placeholder="نفّذ / رفض / نسى / أجّل / نفّذ جزءًا..."></textarea>
+
+<label>4 · إذا رفض: هل أعطى سببًا واضحًا أو بديلًا؟</label>
+<select id="hRefusal">
+<option value="">اختاري</option><option value="3">نعم، سبب واضح + بديل/حل</option>
+<option value="2">سبب واضح بدون بديل</option><option value="1">رفض مختصر أو غير واضح</option><option value="0">رفض مع تقليل/إهانة/قلب اللوم</option>
+</select>
+
+<label>5 · إذا وعد: شكثر التزم؟ <small>0 = ما صار، 4 = التزام واضح</small></label>
+<div class="hub2-range"><input type="range" min="0" max="4" value="2" id="hCommit"><output id="hCommitO">2</output></div>
+
+<label>6 · إذا ما صار الشيء: شنو صار بعدين؟</label>
+<div class="hub2-checks">
+<label><input type="checkbox" id="hRepair"> اعتذر/اعترف بدون تبرير زائد</label>
+<label><input type="checkbox" id="hExplain"> شرح السبب بوضوح</label>
+<label><input type="checkbox" id="hAlternative"> اقترح بديلًا أو وقتًا جديدًا</label>
+<label><input type="checkbox" id="hRepeat"> تكرر نفس النمط سابقًا</label>
+<label><input type="checkbox" id="hBlame"> قلب الموضوع عليّ أو حمّلني السبب</label>
+<label><input type="checkbox" id="hDismiss"> قلّل من احتياجي/شعوري</label>
+</div>
+
+<label>7 · شنو صار داخلچ؟ <small>هذا يصف أثر السلوك عليچ، مو دليلًا على نيته</small></label>
+<textarea id="hImpact" placeholder="مثال: انوجعت، حسيت بالرفض، خفت أكون عبء..."></textarea>
+
+<label>8 · شنو تحتاجين منه فعلًا في هذا النوع من المواقف؟</label>
+<textarea id="hNeed" placeholder="مثال: التزام، وضوح، بديل إذا ما يقدر، احترام عند الرفض..."></textarea>
+
+<div class="hub2-actions">
+<button class="hub2-btn" type="button" id="hAssess">حللي الموقف ←</button>
+<button class="hub2-btn alt" type="button" id="hSave">احفظي كسجل</button>
+<button class="hub2-btn warn" type="button" id="hClear">مسح النموذج</button>
+</div>
+</div>
+
+<div class="hub2-result" id="hResult">
+<b>🧭 القراءة الأولية</b>
+<div class="hub2-score" id="hScore">—</div>
+<div id="hSummary"></div>
+<div class="hub2-decision"><b>القرار العملي المقترح:</b><div id="hDecision"></div></div>
+</div>
+
+<h3>📊 كيف نقيّم «مناسب لي» بدل «كم هو إنسان جيد»؟</h3>
+<table class="hub2-table">
+<thead><tr><th>المحور</th><th>0</th><th>1</th><th>2</th><th>3–4</th><th>وش القرار إذا تكرر؟</th></tr></thead>
+<tbody>
+<tr><td><b>الالتزام</b></td><td>ما صار</td><td>نادر</td><td>متذبذب</td><td>غالبًا واضح</td><td>ما أعتمد عليه في التخطيط إلا بقدر موثوقيته الفعلية.</td></tr>
+<tr><td><b>الإصلاح</b></td><td>لا إصلاح</td><td>دفاع</td><td>أحيانًا</td><td>يعترف ويصلح</td><td>أراقب هل الخلاف ينتهي بإصلاح أم يتراكم.</td></tr>
+<tr><td><b>الاحترام عند الرفض</b></td><td>إهانة/تقليل</td><td>برود/تجاهل</td><td>محايد</td><td>واضح ومحترم</td><td>الرفض بحد ذاته مو المشكلة؛ طريقة الرفض معلومة مهمة.</td></tr>
+<tr><td><b>المبادرة</b></td><td>أنا ألاحق دائمًا</td><td>نادرًا</td><td>مشترك</td><td>يبادر</td><td>أخفف المطاردة وأرى هل يتحرك من نفسه.</td></tr>
+<tr><td><b>الثبات</b></td><td>عشوائي</td><td>متقلب</td><td>متوسط</td><td>ثابت</td><td>أحكم على النمط عبر الوقت، مو على وعد واحد.</td></tr>
+</tbody>
+</table>
+
+<h3>🧠 قاعدة القوة: لا نحاول نعرف شنو داخل رأسه</h3>
+<div class="hub2-decision-grid">
+<div><b>الواقعة</b>«طلبت منه X، وقال Y، وحصل Z.»</div>
+<div><b>التفسير</b>«يمكن ما يحبني / يمكن يشوف نفسه محور المكان.» ← نتركها احتمالًا، مو حقيقة.</div>
+<div><b>المعلومة</b>«لما أطلب X، هل ينفذ؟ وهل يصلح إذا ما قدر؟»</div>
+<div><b>القرار</b>«بناءً على النمط، شنو الشي اللي أعتمد عليه؟ وشنو اللي ما أعتمد عليه؟»</div>
+</div>
+
+<h3>📚 سجل المواقف — مع الوقت تظهر الصورة</h3>
+<div id="hHistory"><div class="hub2-empty">ما سجلنا مواقف للحين. كل موقف صغير مهم إذا تكرر نمطه.</div></div>
+
+<div class="hub2-note">
+<b>🌱 تذكير لمريم:</b> قوتچ مو إنچ تتظاهرين إنچ ما تحتاجينه، ومو إنچ تخفين ضعفچ حتى يخاف يفقدچ. القوة هنا إنچ تعرفين احتياجچ، تقولينه بوضوح، وتشوفين الواقع، ثم تغيّرين قراراتچ بناءً على الواقع بدل مطاردة القبول.
+</div>
+</section>
+
 <section id="diagram">
 <span class="badge">خريطة شاملة</span>
 <h2>🗺️ دايقرام الأجزاء + الإسعاف السريع</h2>
@@ -3848,5 +4402,98 @@ faces();prog();
   update();
 })();
 </script>
+
+<script>
+(function(){
+  var sec=document.getElementById('self-return'); if(!sec) return;
+  function $(id){return document.getElementById(id);}
+  $('srMake').addEventListener('click',function(){
+    var need=$('srNeed').value.trim(), fact=$('srFact').value.trim(), self=$('srSelf').value.trim();
+    $('srMirror').innerHTML='<b>اللي أسمعه منچ:</b> '+(need||'فيه احتياج مهم عندچ، حتى لو ما كتبتيه بعد.')+'<br><br><b>الواقع:</b> '+(fact||'ما زلنا نحتاج نفصل الواقعة عن تفسيرها.');
+    $('srDecision').textContent='قرار الليلة: لا تعيدين نفس الطلب الآن. أعطي مريم الجزء الممكن من الرعاية، وخلي هذا الموقف معلومة تُراقب ضمن النمط، مو حكمًا على قيمتچ أو على الزواج كله.';
+    $('srScript').innerHTML='<b>قولي لنفسچ:</b><br>«أنا انوجعت لأن هذا الشي كان مهمًا لي. ما حصلته الآن. هذا مؤلم، لكنه مو دليل أن قيمتي صفر. باهتم بمريم الآن'+(self?' بـ '+self:'')+'، وبعد ما أهدأ أقرر شنو أحتاج من العلاقة.»';
+    $('srResult').classList.add('show');
+  });
+  $('srClear').addEventListener('click',function(){['srNeed','srFact','srSelf'].forEach(function(id){$(id).value='';});$('srResult').classList.remove('show');});
+})();
+</script>
+
+<script>
+(function(){
+  var sec=document.getElementById('husband-log'); if(!sec) return;
+  function $(id){return document.getElementById(id);}
+  function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+  var commit=$('hCommit'), commitO=$('hCommitO');
+  commit.addEventListener('input',function(){commitO.textContent=commit.value;});
+
+  function vals(){
+    return {
+      req:$('hReq').value.trim(), reply:$('hReply').value.trim(), facts:$('hFacts').value.trim(),
+      refusal:$('hRefusal').value, commit:+commit.value,
+      repair:$('hRepair').checked, explain:$('hExplain').checked, alternative:$('hAlternative').checked,
+      repeat:$('hRepeat').checked, blame:$('hBlame').checked, dismiss:$('hDismiss').checked,
+      impact:$('hImpact').value.trim(), need:$('hNeed').value.trim()
+    };
+  }
+  function assess(v){
+    var score=0, max=16;
+    score += v.commit; 
+    score += +((v.refusal||0));
+    score += v.repair?1:0;
+    score += v.alternative?1:0;
+    score += v.explain?1:0;
+    score -= v.blame?2:0;
+    score -= v.dismiss?2:0;
+    if(score<0) score=0;
+    if(score>max) score=max;
+    var pct=Math.round(score/max*100);
+    var level=pct>=75?'استجابة جيدة نسبيًا في هذا الموقف':pct>=50?'استجابة مختلطة — تحتاج متابعة للنمط':'استجابة غير كافية لاحتياجچ في هذا الموقف';
+    var decision='';
+    if(v.blame||v.dismiss) decision='لا تحاولي إقناعه أكثر الآن. سجلي الواقعة، هدّي جسمچ، واعتبري طريقة تعامله مع احتياجچ معلومة تستحق المتابعة.';
+    else if(v.commit<=1 && v.repeat) decision='خففي اعتمادچ على الوعد في التخطيط. اطلبي اتفاقًا أوضح/بديلًا، ثم راقبي التنفيذ بدل التذكير المتكرر.';
+    else if(v.commit<=1) decision='لا تبنين حكمًا نهائيًا من موقف واحد. سجليه كإشارة، وحددي ما تحتاجينه إذا تكرر.';
+    else if(v.repair||v.alternative) decision='فيه سلوك إصلاحي يمكن البناء عليه. لا تحتاجين مطاردة إضافية؛ راقبي هل يستمر هذا النمط.';
+    else decision='المعلومة الحالية غير مكتملة. لا تقررين من الإحساس وحده؛ اجمعي وقائع أكثر.';
+    $('hScore').textContent=pct+'% · '+level;
+    $('hSummary').innerHTML='<p><b>الواقع:</b> '+(v.facts||'لم يُكتب بعد')+'</p>'+
+      '<p><b>الأثر عليچ:</b> '+(v.impact||'لم يُكتب بعد')+'</p>'+
+      '<p><b>الاحتياج:</b> '+(v.need||'لم يُكتب بعد')+'</p>';
+    $('hDecision').textContent=decision;
+    $('hResult').classList.add('show');
+    return {score,pct,level,decision};
+  }
+  $('hAssess').addEventListener('click',function(){assess(vals());});
+
+  function getHist(){try{return JSON.parse(ls('husband_log_history')||'[]')}catch(e){return[]}}
+  function setHist(a){ls('husband_log_history',JSON.stringify(a));}
+  function render(){
+    var a=getHist(), box=$('hHistory');
+    if(!a.length){box.innerHTML='<div class="hub2-empty">ما سجلنا مواقف للحين. كل موقف صغير مهم إذا تكرر نمطه.</div>';return;}
+    box.innerHTML=a.slice().reverse().map(function(x,i){
+      return '<div class="hub2-entry"><div class="meta"><span>'+x.date+'</span><span class="pill">'+x.pct+'%</span></div>'+
+      '<p><b>الطلب:</b> '+esc(x.req||'—')+'</p><p><b>الواقعة:</b> '+esc(x.facts||'—')+'</p>'+
+      '<p><b>القرار:</b> '+esc(x.decision||'—')+'</p></div>';
+    }).join('');
+  }
+  function esc(t){return String(t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  $('hSave').addEventListener('click',function(){
+    var v=vals();
+    if(!v.req && !v.facts){alert('اكتبي على الأقل شنو طلبتي وشنو صار فعلًا.');return;}
+    var r=assess(v), a=getHist();
+    a.push({date:new Date().toLocaleString('ar-BH'),req:v.req,facts:v.facts,pct:r.pct,decision:r.decision});
+    setHist(a); render();
+    $('hSave').textContent='✅ انحفظ';
+    setTimeout(function(){$('hSave').textContent='احفظي كسجل'},1200);
+  });
+  $('hClear').addEventListener('click',function(){
+    ['hReq','hReply','hFacts','hImpact','hNeed'].forEach(function(id){$(id).value='';});
+    $('hRefusal').value=''; commit.value=2; commitO.textContent='2';
+    ['hRepair','hExplain','hAlternative','hRepeat','hBlame','hDismiss'].forEach(function(id){$(id).checked=false;});
+    $('hResult').classList.remove('show');
+  });
+  render();
+})();
+</script>
+
 </body>
 </html>
