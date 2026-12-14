@@ -455,6 +455,47 @@ table.sheet td{height:44px}
 .hub2-decision-grid b{display:block;color:var(--accent);margin-bottom:4px}
 @media(max-width:700px){.hub2 .rule{grid-template-columns:1fr}.hub2{padding:17px}.hub2-table{font-size:12px}}
 
+
+/* ===== مريم: سيرة الحياة + استعادة الحضور ===== */
+.life-story-page,.grounding-page{
+  margin:28px 0;padding:24px;border:1px solid var(--border);border-radius:24px;
+  background:linear-gradient(180deg,var(--card),var(--bg));box-shadow:0 8px 30px rgba(50,40,70,.06)
+}
+.story-hero,.ground-hero{
+  background:linear-gradient(135deg,var(--accent-soft),var(--rose-soft));
+  border:1px solid var(--border);border-radius:20px;padding:20px;margin-bottom:18px
+}
+.story-hero .big,.ground-hero .big{font-size:21px;font-weight:900;line-height:1.85;margin:0 0 7px}
+.story-note{background:var(--bg);border:1px dashed var(--border);border-radius:14px;padding:12px 15px;font-size:13.5px}
+.story-form,.ground-form{background:var(--card);border:2px solid var(--accent);border-radius:18px;padding:18px;margin:18px 0}
+.story-form label,.ground-form label{display:block;font-weight:750;font-size:14px;margin:12px 0 5px}
+.story-form input,.story-form textarea,.story-form select,.ground-form input,.ground-form textarea,.ground-form select{
+ width:100%;font-family:inherit;font-size:15px;background:var(--bg);color:var(--ink);
+ border:1px solid var(--border);border-radius:10px;padding:9px 12px;box-sizing:border-box
+}
+.story-form textarea,.ground-form textarea{min-height:82px;resize:vertical;line-height:1.8}
+.story-actions,.ground-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.story-btn,.ground-btn{border:0;border-radius:12px;padding:10px 15px;font-family:inherit;font-weight:800;cursor:pointer;background:var(--accent);color:#fff}
+.story-btn.alt,.ground-btn.alt{background:var(--rose)}
+.story-btn.light,.ground-btn.light{background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent)}
+.story-periods{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:18px 0}
+.story-period{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:15px}
+.story-period h4{margin:0 0 5px;color:var(--accent)}
+.story-period small{color:var(--muted)}
+.story-period textarea{width:100%;min-height:120px;margin-top:9px;font-family:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--border);border-radius:10px;padding:10px;resize:vertical;line-height:1.8}
+.story-result,.ground-result{display:none;margin-top:16px;background:var(--accent-soft);border:1px solid var(--accent);border-radius:16px;padding:16px}
+.story-result.show,.ground-result.show{display:block}
+.story-result .line,.ground-result .line{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px 13px;margin:8px 0}
+.story-timeline{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:18px 0}
+.story-timeline span{padding:7px 12px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:13px}
+.ground-protocol{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:18px 0}
+.ground-step{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:15px}
+.ground-step .num{font-size:24px;font-weight:900;color:var(--rose)}
+.ground-step b{display:block;margin:3px 0 5px}
+.ground-step p{margin:0;font-size:13.5px;line-height:1.8}
+.ground-status{font-size:18px;font-weight:900;color:var(--rose);margin:8px 0}
+@media(max-width:700px){.life-story-page,.grounding-page{padding:17px}}
+
 </style>
 </head>
 <body>
@@ -469,8 +510,10 @@ table.sheet td{height:44px}
 <div class="grp">الحين</div>
   <button data-t="plan2027">📅 خطتي: ديسمبر ٢٠٢٦ و٢٠٢٧</button>
   <button data-t="goals">🎯 الأهداف المهمة</button>
-<button data-t="return-session">🌿 رجعيني</button>
+<button data-t="self-return">🌿 رجعيني</button>
   <button data-t="loop">🔁 أفكار تتكرر</button>
+  <button data-t="life-story">📖 سيرة مريم · من اليوم إلى الطفولة</button>
+  <button data-t="grounding">🧭 أرجع للحاضر · السرحان والتخدير</button>
 <div class="grp">البداية</div>
 <button data-t="intro" class="active">📖 مقدمة ومهم تقرينها</button>
   <button onclick="window.location.href='gptnotes.html';">From notes gpt</button>
@@ -611,7 +654,148 @@ table.sheet td{height:44px}
 </div>
 </section>
 
-<!-- LOOP BREAKER -->
+
+<!-- ===== سيرة مريم ===== -->
+<section id="life-story" class="life-story-page">
+  <span class="badge">📖 صفحة الهوية · كتابة السيرة بدون إجبار الذاكرة</span>
+  <h2>📖 سيرة مريم: من أنا؟ وكيف وصلت إلى هنا؟</h2>
+  <div class="story-hero">
+    <p class="big">أنا مو مجموع أسوأ الأشياء اللي صارت لي. أنا قصة كاملة، وأقدر أرجع أتعرف عليها خطوة خطوة.</p>
+    <p>هذي الصفحة تجمع <b>مراجعة الحياة + الكتابة السردية</b>. الهدف مو استخراج ذكريات بالقوة، ولا إثبات أن الماضي كان بطريقة معينة. الهدف أن تبنين رواية عن نفسچ من الأشياء اللي تعرفينها اليوم.</p>
+  </div>
+
+  <div class="care">
+    <h3>🛑 قاعدة مهمة قبل البداية</h3>
+    <p>إذا ما تذكرين طفولتچ، اكتبي «ما أتذكر» وانتهى. لا تكمّلين الفراغ بتخمين أو ذاكرة مصنوعة. الذكريات قد تكون ناقصة، والمشاعر الحالية ليست دليلًا وحدها على حدث محدد. إذا ظهرت ذكريات مؤلمة بقوة أو إحساس انفصال/غرق، وقفي وارجعي للتأريض، وناقشيها مع مختص بدل محاولة فتحها وحدچ.</p>
+  </div>
+
+  <div class="story-timeline">
+    <span>أنا اليوم</span><span>آخر سنوات</span><span>المراهقة</span><span>الطفولة المدرسية</span><span>السنوات الأولى</span>
+  </div>
+
+  <div class="story-form">
+    <h3>1 · صفحة البداية: مريم الآن</h3>
+    <label>أنا مريم، عمري...</label>
+    <input id="storyAge" type="text" placeholder="اكتبي العمر أو المرحلة الحالية">
+    <label>لو بوصف حياتي اليوم بثلاث جمل...</label>
+    <textarea id="storyNow" placeholder="وين أنا؟ شنو يشغلني؟ شنو أحاول أتعلمه؟"></textarea>
+    <label>شنو الأشياء اللي أعرف أني أحبها أو تهمني؟</label>
+    <textarea id="storyValues" placeholder="أشخاص، قيم، أشياء تحبينها، فضول، أحلام، صفات..."></textarea>
+  </div>
+
+  <div class="story-periods">
+    <div class="story-period">
+      <h4>🟢 أنا اليوم</h4><small>الوقائع الحالية، بدون تحليل طويل</small>
+      <textarea id="storyP5" placeholder="شنو يحدث في حياتي الآن؟ شنو أتحمل؟ شنو أبني؟"></textarea>
+    </div>
+    <div class="story-period">
+      <h4>🟡 آخر سنواتي</h4><small>علاقات، قرارات، خسارات، نجاحات، تغييرات</small>
+      <textarea id="storyP4" placeholder="أهم المحطات التي أتذكرها..."></textarea>
+    </div>
+    <div class="story-period">
+      <h4>🟠 المراهقة</h4><small>المدرسة، الصداقة، صورة الذات، البيت، الخوف، الرغبات</small>
+      <textarea id="storyP3" placeholder="شنو أتذكر؟ وإذا ما أتذكر: ما أتذكر."></textarea>
+    </div>
+    <div class="story-period">
+      <h4>🔵 الطفولة المدرسية</h4><small>تقريبًا 6–11، بدون إجبار</small>
+      <textarea id="storyP2" placeholder="أسماء/أماكن/مواقف أتذكرها فعلًا. لا تخمين."></textarea>
+    </div>
+    <div class="story-period">
+      <h4>🟣 السنوات الأولى</h4><small>0–5 تقريبًا؛ ممكن تكون الذاكرة فارغة</small>
+      <textarea id="storyP1" placeholder="ما أتذكر / قصص مؤكدة سمعتها من أهلي / صور أو أشياء أعرفها. افصلي بينهما."></textarea>
+    </div>
+  </div>
+
+  <div class="story-form">
+    <h3>2 · استخراج القصة من غير الغرق</h3>
+    <p>لكل محطة، لا تسألين «ليش أنا صرت كذا؟» أولًا. اسألي:</p>
+    <ol>
+      <li><b>شنو أعرف أنه صار؟</b></li>
+      <li><b>شنو كنت أحتاج وقتها؟</b></li>
+      <li><b>شنو تعلمت عن نفسي أو الناس؟</b></li>
+      <li><b>شنو حملته معي إلى المرحلة التالية؟</b></li>
+      <li><b>شنو ما عاد أحتاج أحمله اليوم؟</b></li>
+    </ol>
+    <label>جملة الهوية القديمة التي تعلمتها...</label>
+    <textarea id="storyOldRule" placeholder="مثلاً: لازم أصرخ على نفسي عشان أتحرك."></textarea>
+    <label>جملة مريم الحالية الأكثر رحمة ودقة...</label>
+    <textarea id="storyNewRule" placeholder="مثلاً: أقدر أتحرك بخطوة صغيرة حتى وأنا خايفة."></textarea>
+  </div>
+
+  <div class="story-form">
+    <h3>3 · الحوادث المهمة: لا نكتب كل شيء</h3>
+    <label>محطة أو حدث ما زال يؤثر فيني</label>
+    <textarea id="storyEvent" placeholder="اكتبي الحدث كما تتذكرينه، بدون ملء الفراغات."></textarea>
+    <label>الأثر اللي أعرفه اليوم</label>
+    <textarea id="storyImpact" placeholder="شنو يطلع في علاقاتي، جسمي، قراراتي، أو نظرتي لنفسي؟"></textarea>
+    <label>شنو أحتاج الآن بدل إعادة عيش الحدث؟</label>
+    <textarea id="storyNeed" placeholder="أمان، حدود، راحة، حزن، دعم، مهارة، قرار..."></textarea>
+  </div>
+
+  <div class="story-actions">
+    <button class="story-btn" id="storySave" type="button">💾 احفظي السيرة على الجهاز</button>
+    <button class="story-btn alt" id="storyBuild" type="button">🧩 رتبي لي خيط القصة</button>
+    <button class="story-btn light" id="storyClear" type="button">مسح الخانات</button>
+  </div>
+  <div id="storyResult" class="story-result"></div>
+
+  <div class="story-note">
+    <b>🎯 هدف الصفحة:</b> مو أنچ تسترجعين كل طفولتچ. الهدف أنچ تصير عندچ قصة متماسكة عن نفسچ: «شنو أعرف، شنو ما أعرف، شنو أثّر فيني، شنو تعلمت، وشنو أختار الآن». هذا يساعد الهوية تكون مبنية على الواقع والأفعال، مو على الفراغات والتخمين.
+  </div>
+</section>
+
+<!-- ===== السرحان والتخدير ===== -->
+<section id="grounding" class="grounding-page">
+  <span class="badge">🧭 بروتوكول الحضور · وقت السرحان والتوهان والتخدير</span>
+  <h2>🧭 أرجع للحاضر</h2>
+  <div class="ground-hero">
+    <p class="big">إذا عقلي يهرب، ما أعاقبه. أرجّع جسمي أول، ثم أعطي عقلي مهمة صغيرة.</p>
+    <p>السرحان والتشتت والتخدير قد يزيدون مع الإرهاق والضغط والقلق، وأحيانًا يحتاجون تقييمًا مهنيًا إذا صاروا شديدين أو يعطلون الحياة. هذي الصفحة إسعاف وتنظيم، مو تشخيص.</p>
+  </div>
+
+  <div class="care">
+    <h3>🛑 متى ما أستخدمه كتمرين عادي؟</h3>
+    <p>إذا صار عندچ فقدان واضح للوقت، ما تعرفين وين كنتِ، تحسين إن العالم أو نفسچ مو حقيقيين بشكل متكرر، أو صار صعب جدًا أداء الأساسيات، لا تحاولين «تجبرين نفسچ» على التركيز. وقفي التمارين الثقيلة واطلبي تقييمًا من مختص نفسي/طبي. وإذا كان فيه خطر على سلامتش أو أفكار لإيذاء النفس، تواصلي فورًا مع شخص قريب وخدمات الطوارئ.</p>
+  </div>
+
+  <div class="ground-protocol">
+    <div class="ground-step"><div class="num">01</div><b>سمّيها</b><p>«أنا سارحة/متخدرة. مو لازم أحل حياتي الآن.»</p></div>
+    <div class="ground-step"><div class="num">02</div><b>وجهي جسمچ</b><p>قولي بصوت مسموع: اليوم، المكان، اسمچ. افتحي عينچ وانظري حولچ.</p></div>
+    <div class="ground-step"><div class="num">03</div><b>حسّي</b><p>اضغطي القدمين 10 ثوانٍ، امسكي شيئًا بملمس واضح، وخذي 3 زفيرات أطول.</p></div>
+    <div class="ground-step"><div class="num">04</div><b>حرّكي</b><p>قومي، امشي 60–90 ثانية، اشربي ماي، أو اغسلي وجهچ. نبي إشارة «أنا هنا».</p></div>
+    <div class="ground-step"><div class="num">05</div><b>مهمة واحدة</b><p>اختاري مهمة مدتها دقيقتان فقط. مؤقت 2:00. لا قائمة طويلة.</p></div>
+    <div class="ground-step"><div class="num">06</div><b>ارجعي</b><p>بعد المؤقت: كم صار حضوري من 0–10؟ إذا تحسن 1 درجة فهذا نجاح.</p></div>
+  </div>
+
+  <div class="ground-form">
+    <h3>⚡ إسعاف 3 دقائق</h3>
+    <label>شدة السرحان/التخدير الآن: <span id="groundIntensityOut">5</span>/10</label>
+    <input id="groundIntensity" type="range" min="0" max="10" value="5">
+    <label>شنو الشي اللي كنتِ تهربين منه أو تتشتتين عنه؟</label>
+    <textarea id="groundTrigger" placeholder="مهمة، مشاعر، محادثة، تعب، ملل، خوف..."></textarea>
+    <label>مهمة الدقيقتين</label>
+    <input id="groundTask" type="text" placeholder="مثلاً: أغسل الكوب / أفتح الملف / أرتب سطح صغير">
+    <div class="ground-actions">
+      <button class="ground-btn" id="groundStart" type="button">▶ ابدئي 3 دقائق</button>
+      <button class="ground-btn light" id="groundFinish" type="button">✅ خلصت المهمة</button>
+    </div>
+    <div id="groundResult" class="ground-result"></div>
+  </div>
+
+  <div class="card">
+    <h3>🌫️ فرق مهم: راحة أم انسحاب؟</h3>
+    <div class="reframe">
+      <div class="old"><b>راحة</b><br>«أحتاج أهدأ، وبعدها أرجع لشيء في حياتي.»</div>
+      <div class="new"><b>انسحاب يثبت نفسه</b><br>«أختفي لأن كل شيء ثقيل، وما عندي خطة رجوع.»</div>
+    </div>
+    <p>إذا كان الانسحاب هو الغالب، لا تطلبين من نفسچ حياة كاملة. اختاري «مرساة يومية»: وجبة، دش، 10 دقائق شمس، مشي قصير، أو مهمة واحدة. الهدف استعادة الاتصال بالحياة تدريجيًا.</p>
+  </div>
+
+  <div class="reassure">
+    <b>الجملة الأساسية:</b> «مو لازم أكون مركزة 100٪ عشان أبدأ. أحتاج حضور 1٪، وخطوة واحدة.»
+  </div>
+</section>
+
 <!-- LOOP BREAKER -->
 <section id="loop">
 <span class="badge">🔁 أداة يومية · كل ما جتچ الأفكار</span>
@@ -4492,6 +4676,81 @@ faces();prog();
     $('hResult').classList.remove('show');
   });
   render();
+})();
+</script>
+
+
+<script>
+(function(){
+  function $(id){return document.getElementById(id);}
+  function save(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function load(k){try{return localStorage.getItem(k)||''}catch(e){return''}}
+  function wire(id){var e=$(id);if(e){e.value=load('mariam_'+id);e.addEventListener('input',function(){save('mariam_'+id,e.value)})}}
+
+  /* سيرة مريم */
+  ['storyAge','storyNow','storyValues','storyP5','storyP4','storyP3','storyP2','storyP1','storyOldRule','storyNewRule','storyEvent','storyImpact','storyNeed'].forEach(wire);
+  var storyIds=['storyAge','storyNow','storyValues','storyP5','storyP4','storyP3','storyP2','storyP1','storyOldRule','storyNewRule','storyEvent','storyImpact','storyNeed'];
+  var storyLabels={
+    storyAge:'العمر/المرحلة الحالية',storyNow:'مريم اليوم',storyValues:'الأشياء التي تهم مريم',
+    storyP5:'أنا اليوم',storyP4:'آخر سنواتي',storyP3:'المراهقة',storyP2:'الطفولة المدرسية',storyP1:'السنوات الأولى',
+    storyOldRule:'القاعدة القديمة',storyNewRule:'القاعدة الجديدة',storyEvent:'محطة مهمة',storyImpact:'الأثر الحالي',storyNeed:'الاحتياج الآن'
+  };
+  function storyText(){
+    return storyIds.map(function(id){var v=$(id).value.trim();return v?storyLabels[id]+': '+v:''}).filter(Boolean).join('\n\n');
+  }
+  var ss=$('storySave');
+  if(ss) ss.addEventListener('click',function(){
+    save('mariam_story_snapshot',storyText());
+    ss.textContent='✅ انحفظت السيرة';
+    setTimeout(function(){ss.textContent='💾 احفظي السيرة على الجهاز'},1500);
+  });
+  var sb=$('storyBuild');
+  if(sb) sb.addEventListener('click',function(){
+    var p5=$('storyP5').value.trim(),p4=$('storyP4').value.trim(),p3=$('storyP3').value.trim(),p2=$('storyP2').value.trim(),p1=$('storyP1').value.trim();
+    var result=$('storyResult');
+    result.innerHTML='<b>🧵 خيط القصة الحالي</b>'+
+      '<div class="line"><b>اليوم:</b> '+(p5||'ما كتبتي بعد')+'</div>'+
+      '<div class="line"><b>السنوات الأخيرة:</b> '+(p4||'ما كتبتي بعد')+'</div>'+
+      '<div class="line"><b>المراهقة:</b> '+(p3||'ما أتذكر/ما كتبتي بعد')+'</div>'+
+      '<div class="line"><b>الطفولة:</b> '+(p2||'ما أتذكر/ما كتبتي بعد')+'</div>'+
+      '<div class="line"><b>السنوات الأولى:</b> '+(p1||'ما أتذكر/ما كتبتي بعد')+'</div>'+
+      '<p><b>الخطوة التالية:</b> اختاري مرحلة واحدة فقط، واكتبي «ما أعرف» إذا ما عندچ ذاكرة واضحة. لا نكمل بالبحث القهري عن التفاصيل.</p>';
+    result.classList.add('show');
+  });
+  var sc=$('storyClear');
+  if(sc) sc.addEventListener('click',function(){
+    if(!confirm('تمسحين خانات السيرة الحالية؟'))return;
+    storyIds.forEach(function(id){$(id).value='';save('mariam_'+id,'');});
+    $('storyResult').classList.remove('show');
+  });
+
+  /* العودة للحاضر */
+  var gi=$('groundIntensity'),go=$('groundIntensityOut');
+  if(gi&&go) gi.addEventListener('input',function(){go.textContent=gi.value});
+  var timer=null, seconds=180;
+  function groundMessage(done){
+    var intensity=+(gi?gi.value:5), task=($('groundTask')?$('groundTask').value.trim():'');
+    var result=$('groundResult');
+    result.innerHTML='<div class="ground-status">'+(done?'✅ رجعتي خطوة للحاضر':'🧭 خلصت 3 دقائق من العودة للحاضر')+'</div>'+
+      '<p><b>الشدة المسجلة:</b> '+intensity+'/10</p>'+
+      '<p><b>مهمة الدقيقتين:</b> '+(task||'اختاري مهمة صغيرة الآن')+'</p>'+
+      '<p><b>التقييم:</b> إذا نزلت الشدة أو زاد حضورچ ولو درجة واحدة، فهذا تقدم. إذا ما تغيرت، لا تعتبرينها فشلًا؛ كرري التأريض أو خذي راحة آمنة وراجعي هل تحتاجين دعمًا إضافيًا.</p>';
+    result.classList.add('show');
+  }
+  var gs=$('groundStart');
+  if(gs) gs.addEventListener('click',function(){
+    if(timer){clearInterval(timer);timer=null;gs.textContent='▶ ابدئي 3 دقائق';return}
+    seconds=180;gs.textContent='⏳ 03:00';
+    timer=setInterval(function(){
+      seconds--;var m=Math.floor(seconds/60),s=seconds%60;
+      gs.textContent='⏳ '+(m<10?'0':'')+m+':'+(s<10?'0':'')+s;
+      if(seconds<=0){clearInterval(timer);timer=null;gs.textContent='✅ خلصت 3 دقائق';groundMessage(false);try{navigator.vibrate&&navigator.vibrate(300)}catch(e){}}
+    },1000);
+  });
+  var gf=$('groundFinish');
+  if(gf) gf.addEventListener('click',function(){groundMessage(true)});
+
+  /* رجعيني = صفحة الإسعاف الموجودة أصلًا */
 })();
 </script>
 
