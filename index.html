@@ -509,6 +509,7 @@ table.sheet td{height:44px}
 <p class="sub">قراءة وتحليل لجلسات IFS الذاتية اللي كتبتيها</p>
 <div class="grp">الحين</div>
   <button data-t="plan2027">📅 خطتي: ديسمبر ٢٠٢٦ و٢٠٢٧</button>
+  <button data-t="agreements">🤝 اتفاقاتي مع نفسي</button>
   <button data-t="goals">🎯 الأهداف المهمة</button>
 <button data-t="self-return">🌿 رجعيني</button>
   <button data-t="loop">🔁 أفكار تتكرر</button>
@@ -4243,6 +4244,261 @@ table.sheet td{height:44px}
 
 <footer class="note">أداة تنظيم ودعم، مو علاج. الخطة تكمّل الدعم المهني وما تحل محله.</footer>
 </section>
+  <style>
+.ag-in{width:100%;font-family:inherit;font-size:14px;background:var(--bg);color:var(--ink);border:1px solid var(--border);border-radius:8px;padding:6px 8px}
+.ag-house{margin:18px 0}
+.ag-roof{height:60px;background:var(--rose);clip-path:polygon(50% 0,100% 100%,0 100%);display:flex;align-items:flex-end;justify-content:center;color:var(--on-accent);font-weight:900}
+.ag-rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;border:3px solid var(--rose);border-radius:0 0 16px 16px;padding:12px}
+.ag-scroll{overflow-x:auto}
+</style>
+
+<section id="agreements">
+<span class="badge">🤝 بيني وبين نفسي</span>
+<h2>🤝 اتفاقاتي مع نفسي</h2>
+
+<div class="practice-tabs">
+<button type="button" class="active" data-practice="ag-1">📝 اتفاقاتي</button>
+<button type="button" data-practice="ag-2">🌤️ من التشتت للوضوح</button>
+<button type="button" data-practice="ag-3">🏠 بيت العقل</button>
+<button type="button" data-practice="ag-4">👧 تربية بناتي</button>
+<button type="button" data-practice="ag-5">💗 تنظيم مشاعري</button>
+</div>
+
+<!-- 1 -->
+<div id="ag-1" class="practice-panel active">
+<div class="goal-list">
+<label class="goal-item"><input type="checkbox" class="ag" data-k="g1"><span>أنام ٨ ساعات.</span></label>
+<label class="goal-item"><input type="checkbox" class="ag" data-k="g2"><span>أقعد من عقب الصلاة.</span></label>
+<label class="goal-item"><input type="checkbox" class="ag" data-k="g3"><span>أكتب كل يوم مذكرة عن اللي صار، عشان أقراها في المستقبل.</span></label>
+<label class="goal-item"><input type="checkbox" class="ag" data-k="g4"><span>أخصص جزء من يومي لهالشي.</span></label>
+<label class="goal-item"><input type="checkbox" class="ag" data-k="g5"><span>أسوي طلبية للبنات، وأرتبها خلال هالأسبوع.</span></label>
+<label class="goal-item"><input type="checkbox" class="ag" data-k="g6"><span>أسوي ميك أب وجلسة تصوير لنفسي.</span></label>
+<label class="goal-item"><input type="checkbox" class="ag" data-k="g7"><span>جلسة تصوير بسيطة لحوراء مع رقم واحد (أو أأجل عيد الميلاد).</span></label>
+</div>
+<div class="lp-form">
+<h4>📓 مذكرتي لنفسي</h4>
+<label>التاريخ</label><input type="text" class="ag" data-k="jd">
+<label>وش صار اليوم؟</label><textarea class="ret-ta ag" data-k="jt"></textarea>
+</div>
+</div>
+
+<!-- 2 -->
+<div id="ag-2" class="practice-panel">
+<div class="lp-form">
+<h4>1️⃣ مستوى التشتت الآن</h4>
+<label>ما هو مستوى التشتت الذهني في ذهني الآن؟ (من ٠ إلى ١٠)</label>
+<div class="lp-int"><input type="range" min="0" max="10" value="5" class="ag" data-k="lvl"><output>5</output></div>
+</div>
+
+<div class="lp-form">
+<h4>2️⃣ أفرغ كل ما في ذهني</h4>
+<p>لا ترتيب، لا تحليل، لا منطقية. فقط أخرج كل ما في رأسي إلى الورقة.</p>
+<div class="lp-timer"><b id="agT">07:00</b><button type="button" class="lp-btn" id="agTb">▶ ابدئي ٧ دقايق</button></div>
+<textarea class="ret-ta ag" data-k="dump" style="min-height:180px"></textarea>
+</div>
+
+<div class="lp-form">
+<h4>3️⃣ أصنف ما في ذهني</h4>
+<label>🌀 مشتتات (ما تحتاج اهتمام الآن)</label><textarea class="ret-ta ag" data-k="c1"></textarea>
+<label>💗 مشاعر (ما أشعر به)</label><textarea class="ret-ta ag" data-k="c2"></textarea>
+<label>🔀 قرارات أحتاج أتخذها</label><textarea class="ret-ta ag" data-k="c3"></textarea>
+<label>🌫️ مخاوف لا أستطيع التحكم فيها الآن</label><textarea class="ret-ta ag" data-k="c4"></textarea>
+<label>✅ مهام يجب أن أفعلها</label><textarea class="ret-ta ag" data-k="c5"></textarea>
+</div>
+
+<div class="lp-form">
+<h4>4️⃣ أفصل وأترك: ما الذي أستطيع التحكم فيه؟</h4>
+<p>أراجع العناصر اللي صنفتها، وأحط كل عنصر في الدائرة المناسبة.</p>
+<svg viewBox="0 0 300 300" style="display:block;max-width:320px;margin:0 auto" role="img" aria-label="ثلاث دوائر: أتحكم، أؤثر، أتركه">
+<circle cx="150" cy="150" r="145" style="fill:var(--rose-soft);stroke:var(--rose)"/>
+<circle cx="150" cy="150" r="100" style="fill:var(--card);stroke:var(--muted)"/>
+<circle cx="150" cy="150" r="55" style="fill:var(--accent-soft);stroke:var(--accent)"/>
+<g text-anchor="middle" style="fill:var(--ink);font-size:15px;font-weight:700">
+<text x="150" y="32">أتركه الآن</text><text x="150" y="78">أأثر فيه</text><text x="150" y="155">أتحكم فيه</text>
+</g>
+</svg>
+<label>🟢 ضمن سيطرتي ويمكنني أتخذ إجراء</label><textarea class="ret-ta ag" data-k="k1"></textarea>
+<label>🟡 ما أتحكم فيه بالكامل، لكن أقدر أأثر عليه</label><textarea class="ret-ta ag" data-k="k2"></textarea>
+<label>🔴 أتركه الآن لأني ما أقدر أتحكم فيه ولا أأثر عليه</label><textarea class="ret-ta ag" data-k="k3"></textarea>
+</div>
+
+<div class="lp-form">
+<h4>5️⃣ أختار ما يهم: أهم ثلاث أمور تحتاج اهتمامي الآن</h4>
+<div class="ag-scroll">
+<table class="sheet">
+<tr><th>الأمر</th><th>لماذا هو مهم؟</th><th>الأهمية ١–٥</th><th>الخطوة التالية الممكنة</th></tr>
+<tr><td><input class="ag-in ag" data-k="p11"></td><td><input class="ag-in ag" data-k="p12"></td><td><input class="ag-in ag" data-k="p13"></td><td><input class="ag-in ag" data-k="p14"></td></tr>
+<tr><td><input class="ag-in ag" data-k="p21"></td><td><input class="ag-in ag" data-k="p22"></td><td><input class="ag-in ag" data-k="p23"></td><td><input class="ag-in ag" data-k="p24"></td></tr>
+<tr><td><input class="ag-in ag" data-k="p31"></td><td><input class="ag-in ag" data-k="p32"></td><td><input class="ag-in ag" data-k="p33"></td><td><input class="ag-in ag" data-k="p34"></td></tr>
+</table>
+</div>
+</div>
+
+<div class="lp-form">
+<h4>6️⃣ خطوتي التالية</h4>
+<p>أختار أمر واحد من الجدول، وأحدد أول خطوة عملية وواضحة.</p>
+<label>ما هو الأمر؟</label><input type="text" class="ag" data-k="n1">
+<label>ما أول خطوة سأقوم بها؟</label><input type="text" class="ag" data-k="n2">
+<label>متى وأين؟</label><input type="text" class="ag" data-k="n3">
+</div>
+</div>
+
+<!-- 3 -->
+<div id="ag-3" class="practice-panel">
+<div class="situation">أتخيل أن عقلي بيت له عدة غرف. كل غرفة تمثل نوع من الأفكار والمشاعر والالتزامات اللي تشغل مساحة من تفكيري وطاقتي حاليًا.<br><b>التعليمات:</b> أدخل كل غرفة وأكتب ما يشغلني، فكرة وحدة مختصرة في كل سطر. أقيّم مساحة كل غرفة من ١ إلى ٥. أكمل كل الغرف، ثم أنتقل لأسئلة المراجعة.</div>
+
+<div class="ag-house">
+<div class="ag-roof">بيت عقلي</div>
+<div class="ag-rooms lp-form" style="margin:0">
+<div><label>🔭 غرفة المستقبل<br><small>الأهداف، الطموح، القرارات اللي أأجلها</small></label><textarea class="ret-ta ag" data-k="r1"></textarea>المساحة ١–٥ <input class="ag-in ag" type="number" min="1" max="5" data-k="s1"></div>
+<div><label>🌧️ غرفة القلق<br><small>المخاوف، السيناريوهات المتكررة، التوقعات السلبية</small></label><textarea class="ret-ta ag" data-k="r2"></textarea>المساحة ١–٥ <input class="ag-in ag" type="number" min="1" max="5" data-k="s2"></div>
+<div><label>📌 غرفة الالتزامات<br><small>المهام، المسؤوليات، الوعود المعلقة</small></label><textarea class="ret-ta ag" data-k="r3"></textarea>المساحة ١–٥ <input class="ag-in ag" type="number" min="1" max="5" data-k="s3"></div>
+<div><label>💗 غرفة المشاعر<br><small>مشاعر متراكمة ما فهمتها أو ما عبرت عنها</small></label><textarea class="ret-ta ag" data-k="r4"></textarea>المساحة ١–٥ <input class="ag-in ag" type="number" min="1" max="5" data-k="s4"></div>
+<div><label>👥 غرفة الآخرين<br><small>توقعات الناس مني، آراؤهم، المقارنات</small></label><textarea class="ret-ta ag" data-k="r5"></textarea>المساحة ١–٥ <input class="ag-in ag" type="number" min="1" max="5" data-k="s5"></div>
+<div><label>🔁 غرفة العادات<br><small>أفكار وسلوكيات متكررة تستهلك وقتي وطاقتي</small></label><textarea class="ret-ta ag" data-k="r6"></textarea>المساحة ١–٥ <input class="ag-in ag" type="number" min="1" max="5" data-k="s6"></div>
+</div>
+</div>
+
+<div class="lp-form">
+<h4>🔎 أسئلة المراجعة</h4>
+<label>أي غرفة أخذت أكبر مساحة من تفكيري؟</label><textarea class="ret-ta ag" data-k="q1"></textarea>
+<label>هل فيه أفكار مشتركة بين أكثر من غرفة؟</label><textarea class="ret-ta ag" data-k="q2"></textarea>
+<label>ما أكثر شي فاجأني مما اكتشفته عن نفسي؟</label><textarea class="ret-ta ag" data-k="q3"></textarea>
+</div>
+
+<div class="lp-form">
+<h4>🧹 إعادة ترتيب بيت العقل: فرز المحتويات</h4>
+<label>🔧 غرفة الإصلاح: أمور تحتاج معالجة أو حوار أو قرار أو تغيير تدريجي</label><textarea class="ret-ta ag" data-k="f1"></textarea>
+<label>🕊️ غرفة التخلي: أفكار أو توقعات أو التزامات ما عادت تخدمني وأقدر أوقف حملها</label><textarea class="ret-ta ag" data-k="f2"></textarea>
+<label>⭐ غرفة الأولويات: أهم ثلاثة أشياء تستحق وقتي وطاقتي الأسبوع القادم</label><textarea class="ret-ta ag" data-k="f3"></textarea>
+<label>🗄️ غرفة الأرشيف: أشياء مهمة ما تحتاج اهتمامي الآن، أرجع لها لاحقًا</label><textarea class="ret-ta ag" data-k="f4"></textarea>
+</div>
+
+<div class="lp-form">
+<h4>🚶‍♀️ خطة التحرك</h4>
+<div class="ag-scroll">
+<table class="sheet">
+<tr><th>الإجراء</th><th>ماذا سأفعل تحديدًا؟</th><th>متى؟</th><th>تم؟</th></tr>
+<tr><td>أولوية</td><td><input class="ag-in ag" data-k="a11"></td><td><input class="ag-in ag" data-k="a12"></td><td><input type="checkbox" class="ag" data-k="a13"></td></tr>
+<tr><td>إصلاح</td><td><input class="ag-in ag" data-k="a21"></td><td><input class="ag-in ag" data-k="a22"></td><td><input type="checkbox" class="ag" data-k="a23"></td></tr>
+<tr><td>أرشيف</td><td><input class="ag-in ag" data-k="a31"></td><td><input class="ag-in ag" data-k="a32"></td><td><input type="checkbox" class="ag" data-k="a33"></td></tr>
+<tr><td>تخلي</td><td><input class="ag-in ag" data-k="a41"></td><td><input class="ag-in ag" data-k="a42"></td><td><input type="checkbox" class="ag" data-k="a43"></td></tr>
+</table>
+</div>
+<label>🌙 سؤال للتأمل: لو صار بيت عقلي أهدأ وأكثر تنظيم، ما أول شي بيتغير في حياتي؟</label><textarea class="ret-ta ag" data-k="end"></textarea>
+</div>
+
+<div class="lp-form">
+<h4>🤝 تعهد الأيام السبعة</h4>
+<label>القرار اللي بأبدأ أنفذه</label><input type="text" class="ag" data-k="w1">
+<label>أول خطوة صغيرة</label><input type="text" class="ag" data-k="w2">
+<label>متى بأسويها؟</label><input type="text" class="ag" data-k="w3">
+<label>وش بأقلل منه عشان أوفر مساحة لهالقرار؟</label><input type="text" class="ag" data-k="w4">
+<div class="lp-checks">
+<label><input type="checkbox" class="ag" data-k="d1"> اليوم ١</label>
+<label><input type="checkbox" class="ag" data-k="d2"> اليوم ٢</label>
+<label><input type="checkbox" class="ag" data-k="d3"> اليوم ٣</label>
+<label><input type="checkbox" class="ag" data-k="d4"> اليوم ٤</label>
+<label><input type="checkbox" class="ag" data-k="d5"> اليوم ٥</label>
+<label><input type="checkbox" class="ag" data-k="d6"> اليوم ٦</label>
+<label><input type="checkbox" class="ag" data-k="d7"> اليوم ٧</label>
+</div>
+</div>
+</div>
+
+<!-- 4 -->
+<div id="ag-4" class="practice-panel">
+<h3>💬 بدل ما أقول… أقول…</h3>
+<div class="card"><p><b>بنتي ضربت أختها</b></p><div class="not-say">بدل: «قولي آسفة»</div><div class="say">«خلينا نشوف إذا هي بخير، ونشوف شلون نصلح اللي صار.»</div></div>
+<div class="card"><p><b>وحدة منهم تصيح</b></p><div class="not-say">بدل: «لا تصيحين، ما فيچ شي»</div><div class="say">«كانت لحظة كبيرة عليچ، صح؟»</div></div>
+<div class="card"><p><b>وقت الضيق</b></p><div class="not-say">بدل: «روحي غرفتچ»</div><div class="say">«أشوف إنچ تمرين بوقت صعب. خلينا نقعد مع بعض دقيقة.»</div></div>
+<div class="card"><p><b>تبي دورها</b></p><div class="not-say">بدل: «استعملي كلامچ»</div><div class="say">أعلمها تقول: «ممكن آخذ دوري؟»</div></div>
+<div class="card"><p><b>سلوك مزعج</b></p><div class="not-say">بدل: «إنتِ شقية»</div><div class="say">«إنتِ تمرين بوقت صعب الحين.»</div></div>
+<div class="card"><p><b>سلوك مو آمن</b></p><div class="not-say">بدل: «إذا سويتيها مرة ثانية ما في حلاو»</div><div class="say">«ما راح أخليچ تسوين هذا. مو آمن.»</div></div>
+
+<h3>🌱 شلون أربي بنات ما يحتاجون موافقة الكل؟</h3>
+<div class="feel-grid">
+<div class="feel-card"><h5>1 · أسألها عن رأيها</h5><p>إذا سألتني «حلو؟» أقول لها وش عجبني، وبعدين أسألها: «وإنتِ وش رايچ؟» وأعطي رأيها مكان جنب رأيي.</p></div>
+<div class="feel-card"><h5>2 · أخليها تحب اللي تحبه</h5><p>تختار كتاب أو هواية أو لبس ما كنت بأختاره، إلا إذا فيه قلق حقيقي. ما أقنعها بذوقي. من حقها يكون ذوقها مختلف.</p></div>
+<div class="feel-card"><h5>3 · أعطي مساحة للاختلاف</h5><p>تقدر تقول «أنا مو موافقة» باحترام. أسمع وجهة نظرها، أشرح قراري، وأثبت على الحد إذا احتاج. ما تحتاج تمثل إنها موافقة عشان تنسمع.</p></div>
+<div class="feel-card"><h5>4 · ما أستخدم الذنب عشان توافق</h5><p>ما أقول «احضني جدتچ ولا بتزعل». أعرض عليها تأشر بإيدها أو تسلم. الأدب ما يعني إنها مسؤولة عن زعل الكبار.</p></div>
+<div class="feel-card"><h5>5 · أساعدها تتخطى الرفض</h5><p>إن ما يلعبون معاها شي يعور. أسمعها، وبعدين أساعدها تلقى لعبة ثانية أو أحد ثاني تلعب معاه. ما تحتاج تقضي يومها تحاول تكسب شخص واحد.</p></div>
+</div>
+
+<h3>🖼️ موقف: تبي تلصق ورقة على الجدار وأبوها ما رضى</h3>
+<div class="situation">أكون جادة: لا معصبة ولا متعاطفة زيادة. آخذها حجرتها، نقعد، وأكلمها.</div>
+<div class="cycle-flow">
+<div class="cycle-box">«ماما ديما، من وش متضايقة؟»</div><div class="cycle-down">↓</div>
+<div class="cycle-box">«تتوقعين ليش البابا ما رضى؟»<br>وإذا ما عرفت: «لأنها بتخرب الجدار، فهذا الشي ما نقدر نسويه.»</div><div class="cycle-down">↓</div>
+<div class="cycle-box">أعطيها خيارات: نلصقها على الثلاجة، أو في حجرتچ، أو على البنش؟</div><div class="cycle-down">↓</div>
+<div class="cycle-box">«هل أوكي نصارخ على ماما وبابا؟» (بتقول لا)</div><div class="cycle-down">↓</div>
+<div class="cycle-box">«إذا صارختي ما نفهم وش تقولين. دايمًا فيه طريقة نحل فيها المشكلة.»</div>
+</div>
+
+<h3>📺 موقف: تصيح تبي تشوف شي في التلفزيون</h3>
+<div class="cycle-flow">
+<div class="cycle-box">«ماما، خذي نفس عميق وتكلمي.»</div><div class="cycle-down">↓</div>
+<div class="cycle-box">إذا تصارخ: «إذا تصارخين ما أقدر أسمعچ ولا أساعدچ.»</div><div class="cycle-down">↓</div>
+<div class="cycle-box">تهدأ وتقول لي بالتفصيل وش مضايقنها</div><div class="cycle-down">↓</div>
+<div class="cycle-box">«عادي نعصب ونتضايق، بس مو عادي نصارخ.»</div><div class="cycle-down">↓</div>
+<div class="cycle-box">«إحنا كعيلة، أنا وبابا ما نرضى نطالع هذا الشي. تبين نطالع شي ثاني؟»</div><div class="cycle-down">↓</div>
+<div class="cycle-box">«عادي تعصبين وتتضايقين، بس ما نصارخ. تبين حضن؟»</div><div class="cycle-down">↓</div>
+<div class="cycle-box">أحضنها وأشجعها: «سويتي شغل حلو، تنفستي وتكلمتي بهدوء.»</div>
+</div>
+<div class="say">أعلمها إن الصراخ ما يجيب لها اللي تبيه، وأشجعها على كل مرة تتنفس وتتكلم بهدوء.</div>
+</div>
+
+<!-- 5 -->
+<div id="ag-5" class="practice-panel">
+<div class="situation">ما علمونا تنظيم المشاعر. هي مهارة نتعلمها، مو شي الكل يعرفه تلقائيًا.</div>
+
+<div class="card"><h3>1 · مهارة التوقف STOP</h3><p>ما يحتاج أتفاعل مع كل شعور أحس فيه.</p><ul><li><b>S توقفي:</b> لا تتفاعلين على طول.</li><li><b>T خذي خطوة لورا.</b></li><li><b>O لاحظي:</b> وش أحس؟ ووش قاعد يصير؟</li><li><b>P كملي بوعي</b> بدل الاندفاع.</li></ul><div class="say">وقفة وحدة ممكن تمنع رد فعل أندم عليه. (من مهارات DBT لتحمل الضيق)</div></div>
+
+<div class="card"><h3>2 · أفحص الحقائق</h3><p>مشاعري لها قيمتها، لكن تفسيري للموقف مو دايمًا دقيق. أسأل:</p><ul><li>وش صار فعلًا؟</li><li>وش قاعدة أفترض؟</li><li>عندي دليل يدعم أفكاري؟</li><li>أنا أتفاعل مع الحاضر، أو مع تجربة قديمة؟</li></ul><div class="say">لا أخلي الافتراض يصير هو واقعي.</div></div>
+
+<div class="card"><h3>3 · التصرف المعاكس</h3><p>أحيانًا المشاعر تدفعني لشي يزيد الوضع سوء:</p><ul><li>القلق يقول: تجنبي المحادثة.</li><li>الخجل يقول: انعزلي.</li><li>الغضب يقول: هاجمي.</li></ul><p>إذا الشعور ما يناسب الحقائق، أو شدته أكبر من الموقف، أجرب عكس اللي يدفعني له.</p><div class="say">أقدر أحس بالشعور بدون ما أطيع أوامره.</div></div>
+
+<div class="card"><h3>4 · مهارة TIPP</h3><p>إذا المشاعر طاغية، أحيانًا أحتاج أهدي جسمي قبل ما أقدر أفكر بوضوح.</p><ul><li><b>الحرارة:</b> ماي بارد على الوجه.</li><li><b>حركة قوية:</b> نشاط بدني قصير وآمن، إذا مناسب صحيًا.</li><li><b>تنفس منتظم:</b> أبطئ تنفسي، خصوصًا الزفير.</li><li><b>إرخاء العضلات:</b> أشد عضلاتي وأرخيها.</li></ul><div class="say">أنظم جسمي أول، عشان أفكر بوضوح وأختار شلون أرد.</div></div>
+
+<div class="card"><h3>5 · العقل الحكيم</h3><p>ما يحتاج أختار بين العاطفة والمنطق.</p><div class="cycle-flow"><div class="cycle-box">💗 العقل العاطفي: وش أحس؟</div><div class="cycle-down">+</div><div class="cycle-box">🧠 العقل المنطقي: وش تقول الحقائق؟</div><div class="cycle-down">=</div><div class="cycle-box"><b>🌿 العقل الحكيم: وش المعقول لما آخذ الاثنين؟</b></div></div><div class="say">أقدر أحترم مشاعري بدون ما أخليها تتخذ كل قرار.</div></div>
+
+<div class="card"><h3>6 · مهارة PLEASE</h3><p>تنظيم مشاعري يتأثر بعنايتي بجسمي:</p><ul><li>أعالج المرض الجسدي.</li><li>أتغذى بشكل متوازن.</li><li>أتجنب المواد اللي تغير المزاج.</li><li>أنام كفاية.</li><li>أتحرك بانتظام.</li></ul><div class="say">أحيانًا اللي يبين مشكلة نفسية يزيده التعب الجسدي.</div></div>
+
+<div class="card"><h3>7 · القبول الجذري</h3><p>أوقف محاربة واقع صار خلاص. أعترف فيه بدون ما أوافق عليه. أقدر أقبل إن أحد آذاني، أو إن علاقة انتهت، أو إني ما حصلت النتيجة اللي أبيها، أو إن شي خارج سيطرتي.</p><div class="say">القبول ما يعني إني موافقة على اللي صار. يعني أوقف أحارب حقيقة إنه صار.</div></div>
+
+<div class="card"><h3>8 · الوعي بالمشاعر الحالية</h3><p>بدل ما أكبت أو أتجنب أو أحكم على مشاعري، ألاحظها:</p><ul><li>أسمي الشعور.</li><li>ألاحظ وين أحسه بجسمي.</li><li>أراقب شدته.</li><li>أخليه يرتفع وينزل بدون ما أتصرف على كل اندفاع.</li></ul><div class="say">المشاعر تجارب مؤقتة، مو حالات دائمة.</div></div>
+
+<div class="card"><h3>9 · أستعد مسبقًا</h3><p>ما أنتظر لين تغمرني المشاعر. قبل الموقف الضاغط:</p><ul><li>أحدد وش ممكن يستفزني.</li><li>أتخيل نفسي أتعامل معه زين.</li><li>أتدرب على المهارات اللي أبي أستخدمها.</li><li>أجهز للتحديات المحتملة.</li></ul><div class="say">أقدر أستعد للمشاعر الصعبة قبل ما تطلع.</div></div>
+
+<div class="card"><h3>10 · أهدي نفسي بالحواس الخمس</h3><p>ما يحتاج أحل المشكلة على طول. أحيانًا أحتاج أساعد نفسي أعدي اللحظة.</p><ul><li>👀 النظر: شي يهدي.</li><li>👂 السمع: صوت هادي.</li><li>👃 الشم: ريحة أحبها.</li><li>👅 التذوق: أرتشف شايي المفضل.</li><li>✋ اللمس: بطانية ناعمة.</li></ul><div class="say">أستحق الراحة حتى لما تكون الحياة مو مريحة.</div></div>
+</div>
+</section>
+
+<script>
+(function(){
+var s=document.getElementById('agreements');
+s.querySelectorAll('.ag').forEach(function(e){
+  var k='ag_'+e.dataset.k, box=e.type==='checkbox';
+  var out=e.type==='range'?e.nextElementSibling:null;
+  try{var v=localStorage.getItem(k); if(v!==null){ if(box) e.checked=v==='1'; else e.value=v; }}catch(x){}
+  if(out) out.textContent=e.value;
+  e.addEventListener(box?'change':'input',function(){
+    if(out) out.textContent=e.value;
+    try{localStorage.setItem(k,box?(e.checked?'1':'0'):e.value);}catch(x){}
+  });
+});
+var t=null, b=document.getElementById('agTb'), o=document.getElementById('agT');
+b.addEventListener('click',function(){
+  if(t){clearInterval(t);t=null;o.textContent='07:00';b.textContent='▶ ابدئي ٧ دقايق';return;}
+  var end=Date.now()+420000; b.textContent='⏹ وقفي';
+  t=setInterval(function(){
+    var n=Math.max(0,Math.round((end-Date.now())/1000));
+    o.textContent='0'+Math.floor(n/60)+':'+('0'+n%60).slice(-2);
+    if(!n){clearInterval(t);t=null;b.textContent='✅ خلص الوقت';}
+  },500);
+});
+})();
+</script>
 </main>
 </div>
 
