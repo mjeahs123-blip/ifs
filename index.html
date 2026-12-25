@@ -5016,90 +5016,115 @@ nav details>summary{cursor:pointer;font-weight:700;color:var(--accent);padding:1
 <script>
 (function(){
 var P=[
-{id:'n1',i:'🧭',n:'ضياع',st:'قيد الاستكشاف',
-job:'يبي يتحرك وما يقدر. تعبان من كثرة الخيارات، ويخاف من العواقب، ويبي دليل.',
-say:'ما يحتاج تختار كل شي. خطوة وحدة، وأنا وياك.',
-now:'اكتبي ٣ أشياء تشغلك، اختاري أصغرها، وخلي الباقي لبعدين.',
-w:['الأسبوع ١–٢: مهمة وحدة باليوم، ومدتها دقيقتين إلى خمس.','الأسبوع ٣–٤: خيارين بس لكل قرار.','الأسبوع ٥–٨: روتين ثابت صباحًا ومساءً.'],
-ok:'تبدين بشي واحد بدون ما تراجعين كل الخيارات.'},
+{id:'n1',i:'🧭',n:'ضياع',st:'جزء جديد · قيد الاستكشاف',
+sit:'يوم خصصتيه لنفسك، تبين ترتبين حياتك، وما عرفتي من وين تبدين.',
+words:['ما أدري وش أسوي','يحتاج إلى دليل','أنا أبي consistency','أبي شي واضح بس'],
+qa:[['وين تحسينه بجسمك؟','في حلقي شوي توقف، وفي صدري وظهري.'],['شنو تحسين تجاهه؟','خوف، ومندمجة معاه.'],['يبي يتحرك وما يقدر؟','إيه، وفقد الرغبة والطاقة.'],['لو محد بيحاسبه، شنو يتمنى؟','أحد يدله.']],
+an:['المشكلة مو قلة رغبة. كل طريق يبين له إن وراه عواقب، فيوقف.','يطلب يقين ١٠٠٪ قبل أول خطوة، فتتأجل.','يحتاج خطوة وحدة، مو خطة حياة كاملة.'],
+frame:'IFS مع معالجة، ومعه خطوات سلوكية صغيرة ومهارة حل المشكلات.',
+goal:'يتحرك وهو مو متأكد تمامًا.',
+plan:['نطمنه: جلوس ٥ دقايق، ومهمة وحدة باليوم.','سؤال واحد: وش تخاف يصير لو اخترت غلط؟ وخيارين بس لكل قرار.','خطوة الصبح وخطوة العصر، وتجربة أسبوعية بثقة ٧٠٪.','مراجعة ١٠ دقايق، والرجوع بأصغر خطوة بدون تعويض.'],
+say:'ما يحتاج تعرف كل الطريق. خلنا نشوف الخطوة الجاية بس.',
+now:'اكتبي ٣ أشياء تشغلك، واختاري أصغرها.',
+ok:'تبدين أسرع، ويقل التردد.'},
 {id:'n2',i:'🚪',n:'المُبعِد',st:'حامي',
-job:'يبعدك عن الجلسة (أكل، شرب، نوم، قيام) عشان ما تلومين نفسك إذا ما وصلتي لشي.',
-say:'بس ١٠ دقايق، وما لازم نوصل لشي.',
-now:'لما يقومك، لاحظي وقولي: «أشوفك». إذا احتاج جسمك شي فعلًا، خذيه وارجعي.',
-w:['الأسبوع ١–٢: جلسات من ٥ دقايق وتوقفين بوقتها.','الأسبوع ٣–٤: اسأليه وش يخاف منه.','الأسبوع ٥–٨: ١٠ دقايق إذا هو مرتاح.'],
-ok:'تخلصين الجلسة القصيرة بدون لوم، حتى لو ما طلع شي.'},
+sit:'كل ما قربتي من الجلسة، يقومك لشي ثاني.',
+words:['يقول لي تاكلين أهم، تشربين أهم، تنامين أهم','ما بتعرفين، وبتسبين روحك','أحس قاعد يقاتلني'],
+qa:[['يستعجلك تقومين؟','إيه، كأنه ما يتحمل أجلس بهدوء وأفكر.'],['يخاف من إيش؟','من اللوم أكثر من المشاعر.'],['لو قلتي له ما راح ألوم نفسي؟','ما يصدق.'],['وش يخليه يهدأ؟','ممكن يهدأ شوي إذا الجلسة قصيرة.']],
+an:['يحميك من تجربة يتوقع تنتهي باللوم.','الوعد الكبير ما يصدقه، ويحتاج يشوف بنفسه.','محاربته تزيد المقاومة.'],
+frame:'IFS: التعرف على الحامي وأخذ إذنه.',
+goal:'يثق إن الجلسة ما تنتهي بعقاب.',
+plan:['جلسات ٥ دقايق، وتوقفين بوقتها.','اسأليه وش يخاف منه، بدون محاولة تغييره.','١٠ دقايق إذا هو مرتاح.','بعد كل جلسة جملة: ما في فشل اليوم.'],
+say:'بس شوي، وما لازم نوصل لشي.',
+now:'لما يقومك قولي: «أشوفك». وإذا جسمك محتاج شي فعلًا، خذيه وارجعي.',
+ok:'تخلصين جلسة قصيرة بدون لوم.'},
 {id:'n3',i:'🗂️',n:'موسّع الخيارات',st:'حامي',
-job:'يفتح ألف موضوع وعلاج عشان ما تفوتك فايدة.',
+sit:'تحاولين تشتغلين على شي واحد، فيفتح كل الملفات.',
+words:['يفتح لي ألف شي','يقول لي لا تسكرين كل ملف','أبي أكبر فائدة'],
+qa:[['وش يقول؟','لازم أدرس من جميع الجهات، وما أعتمد على هالجلسة بس.'],['وش نيته؟','أكبر فائدة.'],['وش يصير من كثرة الخيارات؟','تبهدلني.']],
+an:['نيته زينة، بس كثرة العلاجات ما تخليك تكملين ولا وحد.','يزيد ضياع.','يهدأ إذا عرف إن الأفكار محفوظة.'],
+frame:'IFS، ومعه تحديد الأولويات.',
+goal:'أداة وحدة لفترة كافية.',
+plan:['قائمة «بعدين» وحدة، كل فكرة جديدة تروح فيها.','أداة وحدة، وما تضيفين غيرها.','مراجعة القائمة ١٠ دقايق بالأسبوع.','تختارين أداة ثانية بس إذا الأولى ما نفعت.'],
 say:'ما راح أهمل شي. بنحفظه، والحين واحد بس.',
-now:'أي فكرة جديدة اكتبيها في قائمة «بعدين» وارجعي لمهمتك.',
-w:['الأسبوع ١–٢: قائمة «بعدين» وحدة بس.','الأسبوع ٣–٤: أداة وحدة، وما تضيفين غيرها.','الأسبوع ٥–٨: مراجعة القائمة مرة بالأسبوع، ١٠ دقايق.'],
+now:'اكتبي الفكرة الجديدة في «بعدين» وارجعي لمهمتك.',
 ok:'تكملين أداة وحدة أسبوعين.'},
-{id:'n4',i:'🧠',n:'الخايف من النسيان',st:'قيد الاستكشاف (ممكن يكون هو الحذر)',
-job:'يخاف من تدهور الذاكرة، ومن إنك ما تكونين حاضرة لبناتك، ومن إن أحد يستغل نسيانك.',
-say:'سامعتك. بنكتب المهم، وبنفحص السبب عند دكتور.',
-now:'دفتر واحد لكل شي تخافين تنسينه. ما تختبرين ذاكرتك كل شوي.',
-w:['الأسبوع ١: احجزي طبيب عائلة (نوم، تركيز، تحاليل).','الأسبوع ٢–٤: دفتر واحد ونوم بوقت ثابت.','الأسبوع ٥–٨: قراءة ٥ دقايق، وراجعي النتيجة مع الدكتور.'],
+{id:'n4',i:'🧠',n:'الخايف من النسيان',st:'قيد الاستكشاف · ممكن يكون هو الحذر',
+sit:'تنقطع الجملة أو الفكرة، فيجيك قلق واستعجال.',
+words:['قاعدة أخاف من النسيان','إني ما أكون لهم أم جيدة','كنت شخص ذكي','أخاف من الزهايمر'],
+qa:[['متى بدأ؟','من فترة طويلة، وزاد مع الضغوط.'],['وش أكثر شي يخوفك؟','تدهور الذاكرة، وبناتي، وإني فقدت السيطرة على عقلي.'],['ومع زوجك؟','أخاف أنسى ويستغلني.']],
+an:['يحمي أشياء غالية: أمومتك وذكاءك واستقلالك.','الخوف والمراقبة ممكن يزيدون التشتت.','النسيان له أسباب كثيرة، ويحتاج فحص. ما نفترضه نفسي.'],
+frame:'فحص طبي أولًا، ومعه IFS للخوف.',
+goal:'تعرفين السبب، ويقل الرعب.',
+plan:['طبيب عائلة: نوم، تركيز، تحاليل، ومزاج.','دفتر واحد ونوم بوقت ثابت.','قراءة ٥ دقايق، بدون اختبار لنفسك.','مراجعة مع الدكتور.'],
+say:'سامعتك. بنكتب المهم، وبنفحص السبب.',
+now:'دفتر واحد لكل شي تخافين تنسينه.',
 ok:'يقل الاستعجال لما تنقطع الفكرة.'},
 {id:'n5',i:'⚖️',n:'اللوّام',st:'غير مؤكد إنه جزء مستقل',
-job:'يلومك إذا ما عرفتي أو ضاع وقتك.',
+sit:'تحاولين وما توصلين، فيبدأ اللوم.',
+words:['اللوم صاير طريقة تواصلي مع نفسي','ألوم روحي إني ضيعت وقت'],
+qa:[['متى يطلع؟','إذا ما عرفت، أو طولت الجلسة.'],['مين يحميك منه؟','المُبعِد يحاول.']],
+an:['ممكن يكون وظيفة لجزء ثاني، مثل صرّاخ.','وجوده يخلي كل محاولة مخاطرة.'],
+frame:'IFS مع معالجة، ومعه التعاطف مع الذات.',
+goal:'تغلطين بدون عقاب.',
+plan:['لاحظي اللوم واكتبي جملته.','رد رحيم واحد تكررينه.','استكشاف وظيفته مع معالجة.','تقررين: جزء مستقل أو لا.'],
 say:'سمعتك. وش تخاف يصير لو ما لمتني؟',
 now:'بدّلي «ما عرفت» بـ«ما عرفت للحين».',
-w:['الأسبوع ١–٢: لاحظي اللوم واكتبي جملته.','الأسبوع ٣–٤: رد رحيم واحد.','الأسبوع ٥–٨: استكشفيه مع معالجة.'],
 ok:'ترجعين لمهمتك بعد اللوم أسرع.'}
 ];
 var nav=document.getElementById('nav'), main=document.querySelector('main');
 var old=[].slice.call(nav.children).filter(function(e){return e.tagName!=='H1'&&!e.classList.contains('sub');});
-var all=document.createElement('details');
-all.innerHTML='<summary>📚 كل الصفحات</summary>';
+var all=document.createElement('details');all.innerHTML='<summary>📚 كل الصفحات</summary>';
 var seen={};
-old.forEach(function(e){var t=e.dataset.t; if(t==='intro'||seen[t]){e.remove();return;} if(t)seen[t]=1; all.appendChild(e);});
-function btn(id,text,box){var b=document.createElement('button');b.type='button';b.dataset.t=id;b.textContent=text;b.onclick=function(){show(id,true)};box.appendChild(b);}
+old.forEach(function(e){var t=e.dataset.t;if(t==='intro'||seen[t]){e.remove();return;}if(t)seen[t]=1;all.appendChild(e);});
+function btn(id,text){var b=document.createElement('button');b.type='button';b.dataset.t=id;b.textContent=text;b.onclick=function(){show(id,true)};nav.appendChild(b);}
 function sec(id,html){var s=document.createElement('section');s.id=id;s.innerHTML=html;main.appendChild(s);return s;}
+function list(a){return '<ul class="solution"><li>'+a.join('</li><li>')+'</li></ul>';}
 
-btn('today-home','🏠 اليوم',nav);
+btn('today-home','🏠 اليوم');
 var g=document.createElement('div');g.className='grp';g.textContent='الأجزاء الجديدة';nav.appendChild(g);
 P.forEach(function(p){
-  btn(p.id,p.i+' '+p.n,nav);
-  sec(p.id,'<span class="badge">'+p.st+'</span><h2>'+p.i+' '+p.n+'</h2><div class="situation">'+p.job+'</div>'+
-  '<div class="say">«'+p.say+'»</div><div class="card"><b>الحين:</b> '+p.now+'</div>'+
-  '<h3>خطة ٨ أسابيع</h3>'+p.w.map(function(x){return '<div class="plan-phase">'+x+'</div>';}).join('')+
-  '<div class="card"><b>علامة التقدم:</b> '+p.ok+'</div>'+
-  '<div class="care">خطة مساعدة ذاتية، مو علاج ولا تشخيص. لا تفتحين ذكريات مؤلمة لحالك. إذا جتك أفكار أذى أو اختفاء، وقفي وكلمي أحد، أو ٩٩٩.</div>');
+btn(p.id,p.i+' '+p.n);
+var s=sec(p.id,'<span class="badge">'+p.st+'</span><h2>'+p.i+' '+p.n+'</h2><div class="situation"><b>الموقف:</b> '+p.sit+'</div>'+
+'<h3>🗣️ كلامك</h3>'+p.words.map(function(w){return '<div class="quote2">«'+w+'»</div>';}).join('')+
+'<h3>💬 الأسئلة والأجوبة</h3>'+p.qa.map(function(x){return '<div class="qa"><div class="q">'+x[0]+'</div><div class="a">'+x[1]+'</div></div>';}).join('')+
+'<h3>🔎 التحليل (فرضية)</h3><div class="card">'+list(p.an)+'</div>'+
+'<h3>🩺 خطة العلاج</h3><div class="card treat"><p><b>الإطار:</b> '+p.frame+'</p><p><b>الهدف:</b> '+p.goal+'</p></div>'+
+p.plan.map(function(x,i){return '<div class="plan-phase"><h4>'+['الأسبوع ١–٢','الأسبوع ٣–٤','الأسبوع ٥–٨','الأسبوع ٩–١٢'][i]+'</h4><p>'+x+'</p></div>';}).join('')+
+'<div class="card"><b>علامة التحسن:</b> '+p.ok+'</div>'+
+'<h3>🌿 تمرين</h3><div class="card"><div class="say">«'+p.say+'»</div><p><b>الحين:</b> '+p.now+'</p><textarea class="ret-ta"></textarea></div>'+
+'<div class="care">استكشاف ذاتي مو تشخيص ولا علاج. لا تفتحين ذكريات مؤلمة لحالك. ضيق النفس الشديد أو ألم الصدر يحتاج طوارئ. وأفكار الأذى أو الاختفاء: كلمي أحد الحين أو ٩٩٩.</div>');
+var t=s.querySelector('textarea');
+try{t.value=localStorage.getItem('np_note_'+p.id)||'';}catch(e){}
+t.oninput=function(){try{localStorage.setItem('np_note_'+p.id,t.value);}catch(e){}};
 });
 nav.appendChild(all);
 
 var home=sec('today-home','<h2>🏠 اليوم: خطوة وحدة</h2><p>شلون حالك الحين؟</p><div class="np-row">'+
-'<button class="lp-btn" data-m="0">ضايعة</button><button class="lp-btn" data-m="1">أبي أهرب</button><button class="lp-btn" data-m="2">خيارات واجد</button><button class="lp-btn" data-m="3">خايفة أنسى</button><button class="lp-btn" data-m="4">ألوم نفسي</button></div>'+
-'<div id="npOut"></div><h3>ثوابتي اليوم</h3><div class="goal-list">'+
+['ضايعة','أبي أهرب','خيارات واجد','خايفة أنسى','ألوم نفسي'].map(function(x,i){return '<button class="lp-btn" data-m="'+i+'">'+x+'</button>';}).join('')+
+'</div><div id="npOut"></div><h3>ثوابتي اليوم</h3><div class="goal-list">'+
 ['صلاتي','١٠ دقايق مع نفسي','خطوة وحدة صغيرة'].map(function(t,i){return '<label class="goal-item"><input type="checkbox" data-n="'+i+'"><span>'+t+'</span></label>';}).join('')+
 '</div><div class="lp-timer"><b id="npT">10:00</b><button class="lp-btn" id="npB">▶ ابدئي</button></div>');
-
-home.querySelectorAll('[data-m]').forEach(function(b){b.onclick=function(){
-  var p=P[b.dataset.m];
-  document.getElementById('npOut').innerHTML='<div class="card"><b>'+p.n+'</b><div class="say">«'+p.say+'»</div>'+p.now+'</div>';
-};});
-home.querySelectorAll('[data-n]').forEach(function(c){
-  var k='np_'+new Date().toDateString()+c.dataset.n;
-  try{c.checked=localStorage.getItem(k)==='1';}catch(e){}
-  c.onchange=function(){try{localStorage.setItem(k,c.checked?'1':'0');}catch(e){}};
-});
+home.querySelectorAll('[data-m]').forEach(function(b){b.onclick=function(){var p=P[b.dataset.m];
+document.getElementById('npOut').innerHTML='<div class="card"><b>'+p.n+'</b><div class="say">«'+p.say+'»</div>'+p.now+'</div>';};});
+home.querySelectorAll('[data-n]').forEach(function(c){var k='np_'+new Date().toDateString()+c.dataset.n;
+try{c.checked=localStorage.getItem(k)==='1';}catch(e){}
+c.onchange=function(){try{localStorage.setItem(k,c.checked?'1':'0');}catch(e){}};});
 var t=null;
-document.getElementById('npB').onclick=function(){
-  var b=this,o=document.getElementById('npT');
-  if(t){clearInterval(t);t=null;o.textContent='10:00';b.textContent='▶ ابدئي';return;}
-  var end=Date.now()+600000;b.textContent='⏹ وقفي';
-  t=setInterval(function(){var n=Math.max(0,Math.round((end-Date.now())/1000));
-    o.textContent=Math.floor(n/60)+':'+('0'+n%60).slice(-2);
-    if(!n){clearInterval(t);t=null;b.textContent='✅ خلص، ويكفي';}},500);
-};
+document.getElementById('npB').onclick=function(){var b=this,o=document.getElementById('npT');
+if(t){clearInterval(t);t=null;o.textContent='10:00';b.textContent='▶ ابدئي';return;}
+var end=Date.now()+600000;b.textContent='⏹ وقفي';
+t=setInterval(function(){var n=Math.max(0,Math.round((end-Date.now())/1000));
+o.textContent=Math.floor(n/60)+':'+('0'+n%60).slice(-2);
+if(!n){clearInterval(t);t=null;b.textContent='✅ خلص، ويكفي';}},500);};
 
 ['map','systems','diagram','plan2027','closing','loop','grounding','goals'].forEach(function(id){
-  var s=document.getElementById(id); if(!s) return;
-  var d=document.createElement('div');d.className='card';
-  d.innerHTML='<h3>🆕 الأجزاء الجديدة</h3><p>موسّع الخيارات يزيد الطرق ← ضياع يتوه ← المُبعِد يوقف المحاولة ← اللوّام يلوم. والخوف من النسيان يزيد الاستعجال. (فرضية نختبرها)</p><div class="np-row">'+
-  P.map(function(p){return '<button class="lp-btn alt" data-go="'+p.id+'">'+p.i+' '+p.n+'</button>';}).join('')+'</div>';
-  s.appendChild(d);
-  d.querySelectorAll('[data-go]').forEach(function(b){b.onclick=function(){show(b.dataset.go,true)};});
+var s=document.getElementById(id);if(!s)return;
+var d=document.createElement('div');d.className='card';
+d.innerHTML='<h3>🆕 الأجزاء الجديدة</h3><p>موسّع الخيارات يزيد الطرق، فضياع يتوه، فالمُبعِد يوقف المحاولة، فاللوّام يلوم. والخوف من النسيان يزيد الاستعجال. (فرضية)</p><div class="np-row">'+
+P.map(function(p){return '<button class="lp-btn alt" data-go="'+p.id+'">'+p.i+' '+p.n+'</button>';}).join('')+'</div>';
+s.appendChild(d);
+d.querySelectorAll('[data-go]').forEach(function(b){b.onclick=function(){show(b.dataset.go,true)};});
 });
 show(location.hash.slice(1)||'today-home',false);
 })();
