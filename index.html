@@ -5009,6 +5009,100 @@ faces();prog();
   /* رجعيني = صفحة الإسعاف الموجودة أصلًا */
 })();
 </script>
+<style>
+.np-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+nav details>summary{cursor:pointer;font-weight:700;color:var(--accent);padding:10px 12px}
+</style>
+<script>
+(function(){
+var P=[
+{id:'n1',i:'🧭',n:'ضياع',st:'قيد الاستكشاف',
+job:'يبي يتحرك وما يقدر. تعبان من كثرة الخيارات، ويخاف من العواقب، ويبي دليل.',
+say:'ما يحتاج تختار كل شي. خطوة وحدة، وأنا وياك.',
+now:'اكتبي ٣ أشياء تشغلك، اختاري أصغرها، وخلي الباقي لبعدين.',
+w:['الأسبوع ١–٢: مهمة وحدة باليوم، ومدتها دقيقتين إلى خمس.','الأسبوع ٣–٤: خيارين بس لكل قرار.','الأسبوع ٥–٨: روتين ثابت صباحًا ومساءً.'],
+ok:'تبدين بشي واحد بدون ما تراجعين كل الخيارات.'},
+{id:'n2',i:'🚪',n:'المُبعِد',st:'حامي',
+job:'يبعدك عن الجلسة (أكل، شرب، نوم، قيام) عشان ما تلومين نفسك إذا ما وصلتي لشي.',
+say:'بس ١٠ دقايق، وما لازم نوصل لشي.',
+now:'لما يقومك، لاحظي وقولي: «أشوفك». إذا احتاج جسمك شي فعلًا، خذيه وارجعي.',
+w:['الأسبوع ١–٢: جلسات من ٥ دقايق وتوقفين بوقتها.','الأسبوع ٣–٤: اسأليه وش يخاف منه.','الأسبوع ٥–٨: ١٠ دقايق إذا هو مرتاح.'],
+ok:'تخلصين الجلسة القصيرة بدون لوم، حتى لو ما طلع شي.'},
+{id:'n3',i:'🗂️',n:'موسّع الخيارات',st:'حامي',
+job:'يفتح ألف موضوع وعلاج عشان ما تفوتك فايدة.',
+say:'ما راح أهمل شي. بنحفظه، والحين واحد بس.',
+now:'أي فكرة جديدة اكتبيها في قائمة «بعدين» وارجعي لمهمتك.',
+w:['الأسبوع ١–٢: قائمة «بعدين» وحدة بس.','الأسبوع ٣–٤: أداة وحدة، وما تضيفين غيرها.','الأسبوع ٥–٨: مراجعة القائمة مرة بالأسبوع، ١٠ دقايق.'],
+ok:'تكملين أداة وحدة أسبوعين.'},
+{id:'n4',i:'🧠',n:'الخايف من النسيان',st:'قيد الاستكشاف (ممكن يكون هو الحذر)',
+job:'يخاف من تدهور الذاكرة، ومن إنك ما تكونين حاضرة لبناتك، ومن إن أحد يستغل نسيانك.',
+say:'سامعتك. بنكتب المهم، وبنفحص السبب عند دكتور.',
+now:'دفتر واحد لكل شي تخافين تنسينه. ما تختبرين ذاكرتك كل شوي.',
+w:['الأسبوع ١: احجزي طبيب عائلة (نوم، تركيز، تحاليل).','الأسبوع ٢–٤: دفتر واحد ونوم بوقت ثابت.','الأسبوع ٥–٨: قراءة ٥ دقايق، وراجعي النتيجة مع الدكتور.'],
+ok:'يقل الاستعجال لما تنقطع الفكرة.'},
+{id:'n5',i:'⚖️',n:'اللوّام',st:'غير مؤكد إنه جزء مستقل',
+job:'يلومك إذا ما عرفتي أو ضاع وقتك.',
+say:'سمعتك. وش تخاف يصير لو ما لمتني؟',
+now:'بدّلي «ما عرفت» بـ«ما عرفت للحين».',
+w:['الأسبوع ١–٢: لاحظي اللوم واكتبي جملته.','الأسبوع ٣–٤: رد رحيم واحد.','الأسبوع ٥–٨: استكشفيه مع معالجة.'],
+ok:'ترجعين لمهمتك بعد اللوم أسرع.'}
+];
+var nav=document.getElementById('nav'), main=document.querySelector('main');
+var old=[].slice.call(nav.children).filter(function(e){return e.tagName!=='H1'&&!e.classList.contains('sub');});
+var all=document.createElement('details');
+all.innerHTML='<summary>📚 كل الصفحات</summary>';
+var seen={};
+old.forEach(function(e){var t=e.dataset.t; if(t==='intro'||seen[t]){e.remove();return;} if(t)seen[t]=1; all.appendChild(e);});
+function btn(id,text,box){var b=document.createElement('button');b.type='button';b.dataset.t=id;b.textContent=text;b.onclick=function(){show(id,true)};box.appendChild(b);}
+function sec(id,html){var s=document.createElement('section');s.id=id;s.innerHTML=html;main.appendChild(s);return s;}
 
+btn('today-home','🏠 اليوم',nav);
+var g=document.createElement('div');g.className='grp';g.textContent='الأجزاء الجديدة';nav.appendChild(g);
+P.forEach(function(p){
+  btn(p.id,p.i+' '+p.n,nav);
+  sec(p.id,'<span class="badge">'+p.st+'</span><h2>'+p.i+' '+p.n+'</h2><div class="situation">'+p.job+'</div>'+
+  '<div class="say">«'+p.say+'»</div><div class="card"><b>الحين:</b> '+p.now+'</div>'+
+  '<h3>خطة ٨ أسابيع</h3>'+p.w.map(function(x){return '<div class="plan-phase">'+x+'</div>';}).join('')+
+  '<div class="card"><b>علامة التقدم:</b> '+p.ok+'</div>'+
+  '<div class="care">خطة مساعدة ذاتية، مو علاج ولا تشخيص. لا تفتحين ذكريات مؤلمة لحالك. إذا جتك أفكار أذى أو اختفاء، وقفي وكلمي أحد، أو ٩٩٩.</div>');
+});
+nav.appendChild(all);
+
+var home=sec('today-home','<h2>🏠 اليوم: خطوة وحدة</h2><p>شلون حالك الحين؟</p><div class="np-row">'+
+'<button class="lp-btn" data-m="0">ضايعة</button><button class="lp-btn" data-m="1">أبي أهرب</button><button class="lp-btn" data-m="2">خيارات واجد</button><button class="lp-btn" data-m="3">خايفة أنسى</button><button class="lp-btn" data-m="4">ألوم نفسي</button></div>'+
+'<div id="npOut"></div><h3>ثوابتي اليوم</h3><div class="goal-list">'+
+['صلاتي','١٠ دقايق مع نفسي','خطوة وحدة صغيرة'].map(function(t,i){return '<label class="goal-item"><input type="checkbox" data-n="'+i+'"><span>'+t+'</span></label>';}).join('')+
+'</div><div class="lp-timer"><b id="npT">10:00</b><button class="lp-btn" id="npB">▶ ابدئي</button></div>');
+
+home.querySelectorAll('[data-m]').forEach(function(b){b.onclick=function(){
+  var p=P[b.dataset.m];
+  document.getElementById('npOut').innerHTML='<div class="card"><b>'+p.n+'</b><div class="say">«'+p.say+'»</div>'+p.now+'</div>';
+};});
+home.querySelectorAll('[data-n]').forEach(function(c){
+  var k='np_'+new Date().toDateString()+c.dataset.n;
+  try{c.checked=localStorage.getItem(k)==='1';}catch(e){}
+  c.onchange=function(){try{localStorage.setItem(k,c.checked?'1':'0');}catch(e){}};
+});
+var t=null;
+document.getElementById('npB').onclick=function(){
+  var b=this,o=document.getElementById('npT');
+  if(t){clearInterval(t);t=null;o.textContent='10:00';b.textContent='▶ ابدئي';return;}
+  var end=Date.now()+600000;b.textContent='⏹ وقفي';
+  t=setInterval(function(){var n=Math.max(0,Math.round((end-Date.now())/1000));
+    o.textContent=Math.floor(n/60)+':'+('0'+n%60).slice(-2);
+    if(!n){clearInterval(t);t=null;b.textContent='✅ خلص، ويكفي';}},500);
+};
+
+['map','systems','diagram','plan2027','closing','loop','grounding','goals'].forEach(function(id){
+  var s=document.getElementById(id); if(!s) return;
+  var d=document.createElement('div');d.className='card';
+  d.innerHTML='<h3>🆕 الأجزاء الجديدة</h3><p>موسّع الخيارات يزيد الطرق ← ضياع يتوه ← المُبعِد يوقف المحاولة ← اللوّام يلوم. والخوف من النسيان يزيد الاستعجال. (فرضية نختبرها)</p><div class="np-row">'+
+  P.map(function(p){return '<button class="lp-btn alt" data-go="'+p.id+'">'+p.i+' '+p.n+'</button>';}).join('')+'</div>';
+  s.appendChild(d);
+  d.querySelectorAll('[data-go]').forEach(function(b){b.onclick=function(){show(b.dataset.go,true)};});
+});
+show(location.hash.slice(1)||'today-home',false);
+})();
+</script>
 </body>
 </html>
